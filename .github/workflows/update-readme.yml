@@ -1,0 +1,36 @@
+name: Rebuild README from the live Clones endpoint
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [clones-updated]
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live JSON and rebuild README
+        run: python3 scripts/build_readme.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- README.md data/clones.json; then
+            echo "No changes from live endpoint."
+            exit 0
+          fi
+          git config user.name "thedesigntools-bot"
+          git config user.email "hello@thedesigntools.site"
+          git add README.md data/clones.json
+          git commit -m "Update clones list from live endpoint"
+          git push

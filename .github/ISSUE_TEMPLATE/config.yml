@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: The Design Tools — Clones hub
+    url: https://thedesigntools.site/clones/
+    about: Read the curated list and how projects are chosen.
+  - name: Email a takedown or correction
+    url: mailto:hello@thedesigntools.site?subject=Clones%20correction%20or%20takedown
+    about: Reach the owner directly for takedowns and corrections.

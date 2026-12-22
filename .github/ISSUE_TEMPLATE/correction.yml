@@ -1,0 +1,36 @@
+name: Correction, takedown or project suggestion
+description: Report a problem with a listed project, request a takedown, or suggest a project for the next two-month review.
+title: "[Clones] "
+labels: ["curation"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this about?
+      options:
+        - Correction to a listed project
+        - Broken or wrong link
+        - Licence, ownership or takedown request
+        - Impersonation or re-upload concern
+        - Suggest a project for the next review
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL (or listed project)
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Include evidence and the correction needed. Do not include private information.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact (optional)
+      placeholder: Email or GitHub handle if you want a reply

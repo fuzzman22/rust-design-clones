@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-22T12:44:42+00:00",
+  "page": "https://thedesigntools.site/clones/",
+  "how_it_works": "https://thedesigntools.site/clones/how-it-works/",
+  "policy": "Closed, hand-checked list. Reviewed every two months. Only quality projects that pass our hard gates and quality score are included. No affiliation with the original brands; downloads at your own risk.",
+  "count": 3,
+  "apps": [
+    {
+      "slug": "figma",
+      "name": "Figma",
+      "url": "https://thedesigntools.site/clones/figma/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "photoshop",
+      "name": "Photoshop",
+      "url": "https://thedesigntools.site/clones/photoshop/",
+      "indexable": true,
+      "reviewed_clones": 2
+    }
+  ],
+  "clones": [
+    {
+      "id": 15933,
+      "name": "FigCraft",
+      "slug": "figcraft",
+      "repository": "storytold/figcraft",
+      "repository_url": "https://github.com/storytold/figcraft",
+      "original_app": {
+        "slug": "figma",
+        "name": "Figma"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 6180,
+      "forks": 2151,
+      "contributors": 224,
+      "pushed_at": "2026-12-22T12:33:59Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.21.0",
+        "published_at": "2026-12-16T13:18:18Z",
+        "url": "https://github.com/storytold/figcraft/releases/tag/v0.21.0"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "FreeBSD"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": ".fig (best effort)",
+          "status": "claimed"
+        },
+        {
+          "name": ".figcraft (native)",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 0
+      },
+      "quality_score": 97,
+      "summary": "Open-source interface design and prototyping app written in Rust: frames, auto layout, components and variants, variables and prototypes.",
+      "drawbacks": [
+        "Early alpha: not an established drop-in Figma replacement.",
+        ".fig files open on a best-effort basis; round-trip fidelity is not guaranteed.",
+        "The repository does not name Figma; the original-app attribution is based on its documented interface features (closeness point 4 = 0)."
+      ],
+      "screenshot": "https://raw.githubusercontent.com/storytold/figcraft/main/docs/images/shot-1-hero.png",
+      "tool_url": "https://thedesigntools.site/tools/figcraft/",
+      "last_checked": "2026-12-22 13:37:32"
+    },
+    {
+      "id": 15932,
+      "name": "OpenPhoto",
+      "slug": "openphoto",
+      "repository": "yuanzhixiang/openphoto",
+      "repository_url": "https://github.com/yuanzhixiang/openphoto",
+      "original_app": {
+        "slug": "photoshop",
+        "name": "Photoshop"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 27,
+      "forks": 7,
+      "contributors": 2,
+      "pushed_at": "2026-10-13T13:04:35Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.2.2",
+        "published_at": "2026-10-07T11:16:55Z",
+        "url": "https://github.com/yuanzhixiang/openphoto/releases/tag/v0.2.2"
+      },
+      "platforms": [
+        "macOS"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [
+        {
+          "name": "PSD",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 53,
+      "summary": "A free, open-source Photoshop-style editor for macOS, written in Rust, with the same layout, menus and shortcuts and layered PSD support.",
+      "drawbacks": [
+        "macOS only: the latest release ships as a single universal zip, with no Windows or Linux build.",
+        "Early v0.2.2 with a two-contributor team; long-term maintenance is unproven.",
+        "PSD and Photoshop-parity claims are the project's own and have not been independently verified here."
+      ],
+      "screenshot": "https://raw.githubusercontent.com/yuanzhixiang/openphoto/main/docs/images/hero.png",
+      "tool_url": "https://thedesigntools.site/tools/openphoto/",
+      "last_checked": "2026-12-22 13:37:31"
+    },
+    {
+      "id": 15931,
+      "name": "PhotoCraft",
+      "slug": "photocraft",
+      "repository": "storytold/photocraft",
+      "repository_url": "https://github.com/storytold/photocraft",
+      "original_app": {
+        "slug": "photoshop",
+        "name": "Photoshop"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 85515,
+      "forks": 14821,
+      "contributors": 766,
+      "pushed_at": "2026-12-22T12:31:27Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.24.6",
+        "published_at": "2026-12-10T22:33:27Z",
+        "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.6"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "FreeBSD"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": "PSD",
+          "status": "claimed"
+        },
+        {
+          "name": "PSB",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Clean-room, open-source image editor written in Rust, with Photoshop-style layered editing and real PSD/PSB support.",
+      "drawbacks": [
+        "Early alpha (v0.24.x): feature parity and production reliability are still moving targets.",
+        "Photoshop plug-in compatibility and team handoff are not claimed.",
+        "PSD round-trips are not byte-identical; unusual blocks are carried over, and a few corpus files still differ."
+      ],
+      "screenshot": "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg",
+      "tool_url": "https://thedesigntools.site/tools/photocraft-artcraft/",
+      "last_checked": "2026-12-22 13:37:30"
+    }
+  ]
+}
