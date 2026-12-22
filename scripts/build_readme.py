@@ -56,7 +56,7 @@ def main():
     lines.append("")
     lines.append("> Not affiliated with the original brands. Downloads and installs are at your own risk. Product names and trademarks belong to their owners.")
     lines.append("")
-    lines.append(f"*Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} from the live endpoint. Do not edit the tables by hand — update the site and let the workflow rebuild this file.*")
+    lines.append("*Generated from the live endpoint. Do not edit the tables by hand — update the site and let the workflow rebuild this file.*")
     lines.append("")
 
     if not by_app:
