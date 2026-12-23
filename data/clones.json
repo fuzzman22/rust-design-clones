@@ -1,32 +1,417 @@
 {
-  "generated_at": "2026-12-22T12:44:42+00:00",
+  "generated_at": "2026-12-23T12:25:14+00:00",
+  "lastmod": "2026-12-22T23:49:44+00:00",
   "page": "https://thedesigntools.site/clones/",
   "how_it_works": "https://thedesigntools.site/clones/how-it-works/",
+  "rust": "https://thedesigntools.site/clones/rust/",
+  "markdown": "https://thedesigntools.site/clones.md",
+  "sitemap": "https://thedesigntools.site/clones-sitemap.xml",
   "policy": "Closed, hand-checked list. Reviewed every two months. Only quality projects that pass our hard gates and quality score are included. No affiliation with the original brands; downloads at your own risk.",
-  "count": 3,
+  "count": 20,
+  "categories": [
+    {
+      "slug": "photo",
+      "name": "Photo",
+      "description": "Open-source photo editors and raster image tools that take on commercial photo software.",
+      "url": "https://thedesigntools.site/clones/category/photo/",
+      "indexable": true,
+      "reviewed_clones": 4
+    },
+    {
+      "slug": "design",
+      "name": "Design",
+      "description": "Open-source interface design, vector and prototyping tools that take on commercial design software.",
+      "url": "https://thedesigntools.site/clones/category/design/",
+      "indexable": true,
+      "reviewed_clones": 2
+    },
+    {
+      "slug": "video",
+      "name": "Video",
+      "description": "Open-source video editors that take on commercial video editing software.",
+      "url": "https://thedesigntools.site/clones/category/video/",
+      "indexable": true,
+      "reviewed_clones": 2
+    },
+    {
+      "slug": "audio",
+      "name": "Audio",
+      "description": "Open-source music notation and audio tools that take on commercial music software.",
+      "url": "https://thedesigntools.site/clones/category/audio/",
+      "indexable": true,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "office",
+      "name": "Office",
+      "description": "Open-source office suites that take on commercial document, spreadsheet and presentation software.",
+      "url": "https://thedesigntools.site/clones/category/office/",
+      "indexable": true,
+      "reviewed_clones": 2
+    },
+    {
+      "slug": "3d-cad",
+      "name": "3D & CAD",
+      "description": "Open-source 3D modelling, CAD and technical drawing tools that take on commercial CAD software.",
+      "url": "https://thedesigntools.site/clones/category/3d-cad/",
+      "indexable": true,
+      "reviewed_clones": 3
+    },
+    {
+      "slug": "code",
+      "name": "Code",
+      "description": "Open-source code editors and developer tools that take on commercial developer software.",
+      "url": "https://thedesigntools.site/clones/category/code/",
+      "indexable": true,
+      "reviewed_clones": 2
+    },
+    {
+      "slug": "services",
+      "name": "Services",
+      "description": "Open-source self-hostable alternatives to commercial online services.",
+      "url": "https://thedesigntools.site/clones/category/services/",
+      "indexable": true,
+      "reviewed_clones": 2
+    },
+    {
+      "slug": "utilities",
+      "name": "Utilities",
+      "description": "Open-source everyday desktop utilities that take on commercial utility software.",
+      "url": "https://thedesigntools.site/clones/category/utilities/",
+      "indexable": true,
+      "reviewed_clones": 2
+    }
+  ],
   "apps": [
+    {
+      "slug": "autocad",
+      "name": "AutoCAD",
+      "url": "https://thedesigntools.site/clones/autocad/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "calendly",
+      "name": "Calendly",
+      "url": "https://thedesigntools.site/clones/calendly/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "capcut",
+      "name": "CapCut",
+      "url": "https://thedesigntools.site/clones/capcut/",
+      "indexable": true,
+      "reviewed_clones": 2
+    },
     {
       "slug": "figma",
       "name": "Figma",
       "url": "https://thedesigntools.site/clones/figma/",
+      "indexable": true,
+      "reviewed_clones": 2
+    },
+    {
+      "slug": "file-explorer",
+      "name": "File Explorer",
+      "url": "https://thedesigntools.site/clones/file-explorer/",
       "indexable": false,
       "reviewed_clones": 1
+    },
+    {
+      "slug": "fusion-360",
+      "name": "Fusion 360",
+      "url": "https://thedesigntools.site/clones/fusion-360/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "intellij-idea",
+      "name": "IntelliJ IDEA",
+      "url": "https://thedesigntools.site/clones/intellij-idea/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "lightroom",
+      "name": "Lightroom",
+      "url": "https://thedesigntools.site/clones/lightroom/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "linktree",
+      "name": "Linktree",
+      "url": "https://thedesigntools.site/clones/linktree/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "microsoft-office",
+      "name": "Microsoft Office",
+      "url": "https://thedesigntools.site/clones/microsoft-office/",
+      "indexable": true,
+      "reviewed_clones": 2
     },
     {
       "slug": "photoshop",
       "name": "Photoshop",
       "url": "https://thedesigntools.site/clones/photoshop/",
       "indexable": true,
-      "reviewed_clones": 2
+      "reviewed_clones": 3
+    },
+    {
+      "slug": "sibelius",
+      "name": "Sibelius",
+      "url": "https://thedesigntools.site/clones/sibelius/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "solidworks",
+      "name": "SolidWorks",
+      "url": "https://thedesigntools.site/clones/solidworks/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "total-commander",
+      "name": "Total Commander",
+      "url": "https://thedesigntools.site/clones/total-commander/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "visual-studio-code",
+      "name": "Visual Studio Code",
+      "url": "https://thedesigntools.site/clones/visual-studio-code/",
+      "indexable": false,
+      "reviewed_clones": 1
     }
   ],
   "clones": [
+    {
+      "id": 15962,
+      "name": "Cal.com (Cal.diy)",
+      "slug": "cal-com-cal-diy",
+      "repository": "calcom/cal.diy",
+      "repository_url": "https://github.com/calcom/cal.diy",
+      "category": {
+        "slug": "services",
+        "name": "Services",
+        "url": "https://thedesigntools.site/clones/category/services/"
+      },
+      "original_app": {
+        "slug": "calendly",
+        "name": "Calendly"
+      },
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 51043,
+      "forks": 16000,
+      "contributors": 989,
+      "pushed_at": "2026-11-13T19:35:06Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v6.2.0",
+        "published_at": "2026-03-01T23:49:01Z",
+        "url": "https://github.com/calcom/cal.diy/releases/tag/v6.2.0"
+      },
+      "platforms": [],
+      "install_difficulty": "Hard",
+      "formats": [],
+      "closeness": {
+        "score": 0,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 0
+      },
+      "quality_score": 89,
+      "summary": "Open-source community edition of Cal.com for self-hosting a scheduling instance; the canonical repository is now calcom/cal.diy.",
+      "drawbacks": [
+        "The README warns that Cal.diy is strictly recommended for personal, non-production use and that self-hosting requires advanced server, database and security knowledge.",
+        "No release binary assets; the project is self-hosted from source.",
+        "The README does not mention Calendly; this is a functional scheduling alternative."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/cal-com/",
+      "last_checked": "2026-12-22 23:16:11"
+    },
+    {
+      "id": 15973,
+      "name": "Compositor",
+      "slug": "compositor",
+      "repository": "robbietilton/Compositor",
+      "repository_url": "https://github.com/robbietilton/Compositor",
+      "category": {
+        "slug": "photo",
+        "name": "Photo",
+        "url": "https://thedesigntools.site/clones/category/photo/"
+      },
+      "original_app": {
+        "slug": "photoshop",
+        "name": "Photoshop"
+      },
+      "language": "Swift",
+      "license": "MIT",
+      "stars": 19371,
+      "forks": 1930,
+      "contributors": 27,
+      "pushed_at": "2026-12-22T02:11:11Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v2.1.1",
+        "published_at": "2026-12-22T02:11:09Z",
+        "url": "https://github.com/robbietilton/Compositor/releases/tag/v2.1.1"
+      },
+      "platforms": [
+        "Mac"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": "PSD",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 97,
+      "summary": "Free, open-source image editor for macOS built around the Photoshop workflow, with layers, blend modes and PSD file support.",
+      "drawbacks": [
+        "macOS only: the official release ships as a single .dmg, and the README warns that unofficial ports are not reviewed or supported by the author",
+        "Not a Photoshop plug-in host; production parity with Adobe's feature set is not claimed",
+        "PSD compatibility is described by the project and has not been independently round-trip tested here"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/compositor/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
+      "id": 15976,
+      "name": "Concat",
+      "slug": "concat",
+      "repository": "jub0t/Concat",
+      "repository_url": "https://github.com/jub0t/Concat",
+      "category": {
+        "slug": "video",
+        "name": "Video",
+        "url": "https://thedesigntools.site/clones/category/video/"
+      },
+      "original_app": {
+        "slug": "capcut",
+        "name": "CapCut"
+      },
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "stars": 29212,
+      "forks": 3553,
+      "contributors": 67,
+      "pushed_at": "2026-12-22T15:06:08Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.2.14",
+        "published_at": "2026-12-09T12:59:07Z",
+        "url": "https://github.com/jub0t/Concat/releases/tag/v0.2.14"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux",
+        "Android"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Open-source desktop video editor described as a CapCut alternative, with a multi-track timeline, effects and no watermark or account requirement.",
+      "drawbacks": [
+        "The README does not mention CapCut; the attribution comes from the repository description",
+        "No claimed support for CapCut project files",
+        "AGPL-3.0 obligations may matter for organisations distributing modified versions"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/concat/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
+      "id": 15963,
+      "name": "Double Commander",
+      "slug": "double-commander",
+      "repository": "doublecmd/doublecmd",
+      "repository_url": "https://github.com/doublecmd/doublecmd",
+      "category": {
+        "slug": "utilities",
+        "name": "Utilities",
+        "url": "https://thedesigntools.site/clones/category/utilities/"
+      },
+      "original_app": {
+        "slug": "total-commander",
+        "name": "Total Commander"
+      },
+      "language": "Pascal",
+      "license": "GPL-2.0",
+      "stars": 4959,
+      "forks": 421,
+      "contributors": 85,
+      "pushed_at": "2026-12-22T18:18:35Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v1.2.12",
+        "published_at": "2026-12-12T09:37:10Z",
+        "url": "https://github.com/doublecmd/doublecmd/releases/tag/v1.2.12"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 2,
+        "max": 4,
+        "layout": 1,
+        "menus": 0,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 97,
+      "summary": "Free, cross-platform open-source file manager with two panels side by side; the README says it is inspired by Total Commander.",
+      "drawbacks": [
+        "Inspired by Total Commander rather than a drop-in clone; the README does not claim Total Commander plug-in or configuration compatibility.",
+        "Total Commander is Windows-only commercial software; Double Commander also runs on macOS and Linux."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/double-commander/",
+      "last_checked": "2026-12-22 23:16:11"
+    },
     {
       "id": 15933,
       "name": "FigCraft",
       "slug": "figcraft",
       "repository": "storytold/figcraft",
       "repository_url": "https://github.com/storytold/figcraft",
+      "category": {
+        "slug": "design",
+        "name": "Design",
+        "url": "https://thedesigntools.site/clones/category/design/"
+      },
       "original_app": {
         "slug": "figma",
         "name": "Figma"
@@ -80,11 +465,512 @@
       "last_checked": "2026-12-22 13:37:32"
     },
     {
+      "id": 15959,
+      "name": "FreeCAD",
+      "slug": "freecad",
+      "repository": "FreeCAD/FreeCAD",
+      "repository_url": "https://github.com/FreeCAD/FreeCAD",
+      "category": {
+        "slug": "3d-cad",
+        "name": "3D & CAD",
+        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+      },
+      "original_app": {
+        "slug": "solidworks",
+        "name": "SolidWorks"
+      },
+      "language": "C++",
+      "license": "LGPL-2.1",
+      "stars": 36820,
+      "forks": 6650,
+      "contributors": 1134,
+      "pushed_at": "2026-12-22T20:15:35Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "26.3",
+        "published_at": "2026-12-03T15:07:52Z",
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 0,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 0
+      },
+      "quality_score": 95,
+      "summary": "Free, open-source multiplatform 3D parametric modeler with Windows, macOS and Linux installers in its official releases.",
+      "drawbacks": [
+        "The README does not mention SolidWorks; this is a functional parametric-CAD alternative rather than a SolidWorks interface clone.",
+        "SolidWorks native part and assembly formats are not claimed as supported; the README lists STEP among interchange formats."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/freecad/",
+      "last_checked": "2026-12-22 23:16:10"
+    },
+    {
+      "id": 15977,
+      "name": "GenOffice",
+      "slug": "genoffice",
+      "repository": "genspark-ai/genoffice",
+      "repository_url": "https://github.com/genspark-ai/genoffice",
+      "category": {
+        "slug": "office",
+        "name": "Office",
+        "url": "https://thedesigntools.site/clones/category/office/"
+      },
+      "original_app": {
+        "slug": "microsoft-office",
+        "name": "Microsoft Office"
+      },
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 15702,
+      "forks": 2079,
+      "contributors": 113,
+      "pushed_at": "2026-12-22T06:16:09Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.15.259",
+        "published_at": "2026-12-21T20:48:21Z",
+        "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.259"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": "DOCX / XLSX / PPTX",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Free, open-source office suite for Docs, Sheets, Slides, PDF, Markdown and HTML with real .docx/.xlsx/.pptx file support and an optional AI panel.",
+      "drawbacks": [
+        "The README labels its voice control and AI command editing as experimental and off by default",
+        "BYO API key is needed for hosted AI features; no fixed price is claimed here",
+        "Office file fidelity on complex documents should be checked on your own files"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/genoffice/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
+      "id": 15960,
+      "name": "LibreCAD",
+      "slug": "librecad",
+      "repository": "LibreCAD/LibreCAD",
+      "repository_url": "https://github.com/LibreCAD/LibreCAD",
+      "category": {
+        "slug": "3d-cad",
+        "name": "3D & CAD",
+        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+      },
+      "original_app": {
+        "slug": "autocad",
+        "name": "AutoCAD"
+      },
+      "language": "C++",
+      "license": "GPL-2.0-only",
+      "stars": 6743,
+      "forks": 1374,
+      "contributors": 191,
+      "pushed_at": "2026-12-22T02:05:10Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v2.2.1.6",
+        "published_at": "2026-10-17T01:07:16Z",
+        "url": "https://github.com/LibreCAD/LibreCAD/releases/tag/v2.2.1.6"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": "DXF",
+          "status": "claimed"
+        },
+        {
+          "name": "DWG",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 1,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 1,
+        "mention": 0
+      },
+      "quality_score": 92,
+      "summary": "Cross-platform 2D CAD drawing tool based on the QCAD community edition; its repository says it reads DXF/DWG and writes DXF/DWG/PDF/SVG.",
+      "drawbacks": [
+        "The README does not mention AutoCAD; the link is through the DXF/DWG formats named in the repository description.",
+        "2D drafting only, not a 3D modeller.",
+        "The GitHub API reports the license as NOASSERTION; the LICENSE file states GPLv2."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/librecad/",
+      "last_checked": "2026-12-22 23:16:11"
+    },
+    {
+      "id": 15980,
+      "name": "LinkStack",
+      "slug": "linkstack",
+      "repository": "LinkStackOrg/LinkStack",
+      "repository_url": "https://github.com/LinkStackOrg/LinkStack",
+      "category": {
+        "slug": "services",
+        "name": "Services",
+        "url": "https://thedesigntools.site/clones/category/services/"
+      },
+      "original_app": {
+        "slug": "linktree",
+        "name": "Linktree"
+      },
+      "language": "PHP",
+      "license": "AGPL-3.0",
+      "stars": 3999,
+      "forks": 453,
+      "contributors": 46,
+      "pushed_at": "2026-12-18T18:21:03Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v4.8.8",
+        "published_at": "2026-10-22T07:10:16Z",
+        "url": "https://github.com/LinkStackOrg/LinkStack/releases/tag/v4.8.8"
+      },
+      "platforms": [
+        "Web"
+      ],
+      "install_difficulty": "Hard",
+      "formats": [],
+      "closeness": {
+        "score": 2,
+        "max": 4,
+        "layout": 1,
+        "menus": 0,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 92,
+      "summary": "Self-hosted, open-source link-in-bio page builder described in its README as an open-source Linktree alternative, with themes.",
+      "drawbacks": [
+        "Self-hosting requires your own PHP web server and database",
+        "No release binaries: distributed as a source zip/update zip",
+        "AGPL-3.0 obligations apply if you modify and offer it over a network"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/linkstack/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
+      "id": 15957,
+      "name": "MuseScore Studio",
+      "slug": "musescore-studio",
+      "repository": "musescore/MuseScore",
+      "repository_url": "https://github.com/musescore/MuseScore",
+      "category": {
+        "slug": "audio",
+        "name": "Audio",
+        "url": "https://thedesigntools.site/clones/category/audio/"
+      },
+      "original_app": {
+        "slug": "sibelius",
+        "name": "Sibelius"
+      },
+      "language": "C++",
+      "license": "GPL-3.0-only",
+      "stars": 15651,
+      "forks": 3509,
+      "contributors": 577,
+      "pushed_at": "2026-12-22T15:32:25Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v4.7.8",
+        "published_at": "2026-12-03T11:06:36Z",
+        "url": "https://github.com/musescore/MuseScore/releases/tag/v4.7.8"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 0,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 0
+      },
+      "quality_score": 100,
+      "summary": "Free, open-source music notation and composition software with macOS, Windows and Linux installers published in its official releases.",
+      "drawbacks": [
+        "The README does not mention Sibelius; this is a functional notation alternative rather than a Sibelius interface or file-format clone.",
+        "The GitHub API reports the license as NOASSERTION; the LICENSE file states GNU General Public License version 3."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/musescore-studio/",
+      "last_checked": "2026-12-22 23:16:10"
+    },
+    {
+      "id": 15958,
+      "name": "ONLYOFFICE Desktop Editors",
+      "slug": "onlyoffice-desktop-editors",
+      "repository": "ONLYOFFICE/DesktopEditors",
+      "repository_url": "https://github.com/ONLYOFFICE/DesktopEditors",
+      "category": {
+        "slug": "office",
+        "name": "Office",
+        "url": "https://thedesigntools.site/clones/category/office/"
+      },
+      "original_app": {
+        "slug": "microsoft-office",
+        "name": "Microsoft Office"
+      },
+      "language": "",
+      "license": "AGPL-3.0",
+      "stars": 5997,
+      "forks": 603,
+      "contributors": 15,
+      "pushed_at": "2026-11-13T11:50:06Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v10.0.0",
+        "published_at": "2026-10-13T10:18:58Z",
+        "url": "https://github.com/ONLYOFFICE/DesktopEditors/releases/tag/v10.0.0"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": "DOCX / XLSX / PPTX (OOXML)",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 1,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 1,
+        "mention": 0
+      },
+      "quality_score": 89,
+      "summary": "Open-source desktop office suite for documents, spreadsheets, presentations, PDFs and PDF forms on Windows, Linux and macOS; the README lists DOCX, XLSX and PPTX support.",
+      "drawbacks": [
+        "AGPL-3.0 license — check your organisation's policy before deploying.",
+        "The README does not name Microsoft Office; this is an Office-format alternative, not a claimed interface clone."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/onlyoffice-desktop-editors/",
+      "last_checked": "2026-12-22 23:16:10"
+    },
+    {
+      "id": 15956,
+      "name": "OpenCut",
+      "slug": "opencut",
+      "repository": "OpenCut-app/OpenCut",
+      "repository_url": "https://github.com/OpenCut-app/OpenCut",
+      "category": {
+        "slug": "video",
+        "name": "Video",
+        "url": "https://thedesigntools.site/clones/category/video/"
+      },
+      "original_app": {
+        "slug": "capcut",
+        "name": "CapCut"
+      },
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 100867,
+      "forks": 10138,
+      "contributors": 101,
+      "pushed_at": "2026-09-24T09:24:44Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.3.0",
+        "published_at": "2026-04-15T02:04:44Z",
+        "url": "https://github.com/OpenCut-app/OpenCut/releases/tag/v0.3.0"
+      },
+      "platforms": [],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 0,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 0
+      },
+      "quality_score": 79,
+      "summary": "Open-source video editor for web, desktop and mobile; the repository describes itself as the open-source CapCut alternative.",
+      "drawbacks": [
+        "The main repository is being rewritten from the ground up and says it is not yet set up to take outside contributions.",
+        "The README states that opencut.app currently runs the previous classic version (opencut-app/opencut-classic).",
+        "The README does not mention CapCut by name; the comparison comes from the repository description."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/opencut/",
+      "last_checked": "2026-12-22 23:16:10"
+    },
+    {
+      "id": 15979,
+      "name": "OpenIDEA",
+      "slug": "openidea",
+      "repository": "l0ng-ai/openidea",
+      "repository_url": "https://github.com/l0ng-ai/openidea",
+      "category": {
+        "slug": "code",
+        "name": "Code",
+        "url": "https://thedesigntools.site/clones/category/code/"
+      },
+      "original_app": {
+        "slug": "intellij-idea",
+        "name": "IntelliJ IDEA"
+      },
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 16394,
+      "forks": 1626,
+      "contributors": 401,
+      "pushed_at": "2026-12-22T22:28:23Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.1.62",
+        "published_at": "2026-12-21T00:14:25Z",
+        "url": "https://github.com/l0ng-ai/openidea/releases/tag/v0.1.62"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Open-source IDE rebuilt in Rust that brings the IntelliJ IDEA keymap and tool windows, with debugger, Git, terminal and database and HTTP clients.",
+      "drawbacks": [
+        "README states its plugin API is still a preview",
+        "A keymap and tool-window layout do not imply full IntelliJ IDEA plug-in or project-file compatibility",
+        "Not affiliated with JetBrains (stated in the README)"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/openidea/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
+      "id": 15975,
+      "name": "OpenPencil",
+      "slug": "openpencil",
+      "repository": "open-pencil/open-pencil",
+      "repository_url": "https://github.com/open-pencil/open-pencil",
+      "category": {
+        "slug": "design",
+        "name": "Design",
+        "url": "https://thedesigntools.site/clones/category/design/"
+      },
+      "original_app": {
+        "slug": "figma",
+        "name": "Figma"
+      },
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 11002,
+      "forks": 1204,
+      "contributors": 112,
+      "pushed_at": "2026-12-22T19:58:11Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.18.0",
+        "published_at": "2026-12-06T19:52:35Z",
+        "url": "https://github.com/open-pencil/open-pencil/releases/tag/v0.18.0"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": ".fig",
+          "status": "claimed"
+        },
+        {
+          "name": ".sketch",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Open-source design editor that opens .fig, .pen and .sketch files, supports the Figma Plugin API and offers live collaboration.",
+      "drawbacks": [
+        "Figma file fidelity and plug-in compatibility are project claims and need testing on real design files",
+        "The README highlights an AI-native feature set and programmable SDK, so it is broader than a pure Figma look-alike",
+        "Collaboration and .fig round-tripping are not independently verified here"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/openpencil/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
       "id": 15932,
       "name": "OpenPhoto",
       "slug": "openphoto",
       "repository": "yuanzhixiang/openphoto",
       "repository_url": "https://github.com/yuanzhixiang/openphoto",
+      "category": {
+        "slug": "photo",
+        "name": "Photo",
+        "url": "https://thedesigntools.site/clones/category/photo/"
+      },
       "original_app": {
         "slug": "photoshop",
         "name": "Photoshop"
@@ -136,6 +1022,11 @@
       "slug": "photocraft",
       "repository": "storytold/photocraft",
       "repository_url": "https://github.com/storytold/photocraft",
+      "category": {
+        "slug": "photo",
+        "name": "Photo",
+        "url": "https://thedesigntools.site/clones/category/photo/"
+      },
       "original_app": {
         "slug": "photoshop",
         "name": "Photoshop"
@@ -187,6 +1078,223 @@
       "screenshot": "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg",
       "tool_url": "https://thedesigntools.site/tools/photocraft-artcraft/",
       "last_checked": "2026-12-22 13:37:30"
+    },
+    {
+      "id": 15974,
+      "name": "RapidRAW",
+      "slug": "rapidraw",
+      "repository": "CyberTimon/RapidRAW",
+      "repository_url": "https://github.com/CyberTimon/RapidRAW",
+      "category": {
+        "slug": "photo",
+        "name": "Photo",
+        "url": "https://thedesigntools.site/clones/category/photo/"
+      },
+      "original_app": {
+        "slug": "lightroom",
+        "name": "Lightroom"
+      },
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "stars": 11625,
+      "forks": 738,
+      "contributors": 122,
+      "pushed_at": "2026-12-22T22:38:57Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v1.7.4",
+        "published_at": "2026-12-17T20:12:14Z",
+        "url": "https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux",
+        "Android"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": "Lightroom Classic catalog import",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 0,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Non-destructive, GPU-accelerated RAW photo editor and library built as an alternative to Adobe Lightroom, with local AI tools.",
+      "drawbacks": [
+        "AGPL-3.0 obligations may matter for organisations distributing modified versions",
+        "Lightroom catalog and XMP compatibility are project claims and should be tested on your own library",
+        "AI features run on your own computer and need capable hardware"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/rapidraw/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
+      "id": 15981,
+      "name": "rustyfiles",
+      "slug": "rustyfiles",
+      "repository": "gelenmedya/rustyfiles",
+      "repository_url": "https://github.com/gelenmedya/rustyfiles",
+      "category": {
+        "slug": "utilities",
+        "name": "Utilities",
+        "url": "https://thedesigntools.site/clones/category/utilities/"
+      },
+      "original_app": {
+        "slug": "file-explorer",
+        "name": "File Explorer"
+      },
+      "language": "Rust",
+      "license": "MIT",
+      "stars": 18893,
+      "forks": 1124,
+      "contributors": 192,
+      "pushed_at": "2026-12-22T21:55:47Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v1.3.3",
+        "published_at": "2026-12-22T08:49:44Z",
+        "url": "https://github.com/gelenmedya/rustyfiles/releases/tag/v1.3.3"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 2,
+        "max": 4,
+        "layout": 1,
+        "menus": 0,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Fast, Rust-written file manager for Windows and macOS that looks like File Explorer, with tabs, dual panes and archives that open like folders.",
+      "drawbacks": [
+        "README marks macOS 26 support on Apple silicon and Intel as beta",
+        "README carries an antivirus warning about false positives; check the project's note before installing",
+        "Not a Windows shell replacement; File Explorer configuration and plug-ins are not claimed as compatible"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/rustyfiles/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
+      "id": 15978,
+      "name": "SolidCraft",
+      "slug": "solidcraft",
+      "repository": "tangency-labs/solidcraft",
+      "repository_url": "https://github.com/tangency-labs/solidcraft",
+      "category": {
+        "slug": "3d-cad",
+        "name": "3D & CAD",
+        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+      },
+      "original_app": {
+        "slug": "fusion-360",
+        "name": "Fusion 360"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 22589,
+      "forks": 3301,
+      "contributors": 870,
+      "pushed_at": "2026-12-22T22:42:34Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.69.1",
+        "published_at": "2026-12-22T01:20:32Z",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.69.1"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 0,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 0
+      },
+      "quality_score": 100,
+      "summary": "Open-source parametric 3D CAD application built in pure Rust, with sketching, dimensions, solid modelling and an editable timeline.",
+      "drawbacks": [
+        "The README does not mention Fusion 360 or claim Fusion 360 file compatibility; this is a functional parametric-CAD alternative based on the third-party clonesof.com classification",
+        "Fusion 360 native formats and CAM/CAE workflows are not claimed as supported",
+        "The project is under active development, so long-term file-format stability needs checking"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/solidcraft-cad/",
+      "last_checked": "2026-12-22 23:49:44"
+    },
+    {
+      "id": 15961,
+      "name": "VSCodium",
+      "slug": "vscodium",
+      "repository": "VSCodium/vscodium",
+      "repository_url": "https://github.com/VSCodium/vscodium",
+      "category": {
+        "slug": "code",
+        "name": "Code",
+        "url": "https://thedesigntools.site/clones/category/code/"
+      },
+      "original_app": {
+        "slug": "visual-studio-code",
+        "name": "Visual Studio Code"
+      },
+      "language": "Shell",
+      "license": "MIT",
+      "stars": 34594,
+      "forks": 1968,
+      "contributors": 146,
+      "pushed_at": "2026-12-17T00:28:41Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "1.143.17232",
+        "published_at": "2026-10-28T08:54:31Z",
+        "url": "https://github.com/VSCodium/vscodium/releases/tag/1.143.17232"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 1,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Free/Libre Open Source Software binaries of Visual Studio Code, built without Microsoft branding and with telemetry disabled, per the project README.",
+      "drawbacks": [
+        "Rebuilt binaries of the Visual Studio Code repository rather than a separate editor codebase.",
+        "The README explains that Visual Studio Marketplace terms restrict use to Visual Studio products, so VSCodium uses open-vsx.org instead; some extensions have licences restricting them to the official build."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/vscodium/",
+      "last_checked": "2026-12-22 23:16:11"
     }
   ]
 }
