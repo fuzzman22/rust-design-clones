@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T12:20:06+00:00",
-  "lastmod": "2026-12-24T13:29:42+00:00",
+  "generated_at": "2026-12-26T11:45:10+00:00",
+  "lastmod": "2026-12-25T20:32:05+00:00",
   "page": "https://thedesigntools.site/clones/",
   "how_it_works": "https://thedesigntools.site/clones/how-it-works/",
   "rust": "https://thedesigntools.site/clones/rust/",
   "markdown": "https://thedesigntools.site/clones.md",
   "sitemap": "https://thedesigntools.site/clones-sitemap.xml",
   "policy": "Closed, hand-checked list. Reviewed every two months. Only quality projects that pass our hard gates and quality score are included. No affiliation with the original brands; downloads at your own risk.",
-  "count": 20,
+  "count": 39,
   "categories": [
     {
       "slug": "photo",
@@ -15,7 +15,7 @@
       "description": "Open-source photo editors and raster image tools that take on commercial photo software.",
       "url": "https://thedesigntools.site/clones/category/photo/",
       "indexable": true,
-      "reviewed_clones": 4
+      "reviewed_clones": 6
     },
     {
       "slug": "design",
@@ -23,7 +23,7 @@
       "description": "Open-source interface design, vector and prototyping tools that take on commercial design software.",
       "url": "https://thedesigntools.site/clones/category/design/",
       "indexable": true,
-      "reviewed_clones": 2
+      "reviewed_clones": 6
     },
     {
       "slug": "video",
@@ -31,7 +31,7 @@
       "description": "Open-source video editors that take on commercial video editing software.",
       "url": "https://thedesigntools.site/clones/category/video/",
       "indexable": true,
-      "reviewed_clones": 2
+      "reviewed_clones": 4
     },
     {
       "slug": "audio",
@@ -39,7 +39,7 @@
       "description": "Open-source music notation and audio tools that take on commercial music software.",
       "url": "https://thedesigntools.site/clones/category/audio/",
       "indexable": true,
-      "reviewed_clones": 1
+      "reviewed_clones": 2
     },
     {
       "slug": "office",
@@ -47,7 +47,7 @@
       "description": "Open-source office suites that take on commercial document, spreadsheet and presentation software.",
       "url": "https://thedesigntools.site/clones/category/office/",
       "indexable": true,
-      "reviewed_clones": 2
+      "reviewed_clones": 6
     },
     {
       "slug": "3d-cad",
@@ -55,7 +55,7 @@
       "description": "Open-source 3D modelling, CAD and technical drawing tools that take on commercial CAD software.",
       "url": "https://thedesigntools.site/clones/category/3d-cad/",
       "indexable": true,
-      "reviewed_clones": 3
+      "reviewed_clones": 5
     },
     {
       "slug": "code",
@@ -71,7 +71,7 @@
       "description": "Open-source self-hostable alternatives to commercial online services.",
       "url": "https://thedesigntools.site/clones/category/services/",
       "indexable": true,
-      "reviewed_clones": 2
+      "reviewed_clones": 3
     },
     {
       "slug": "utilities",
@@ -79,14 +79,56 @@
       "description": "Open-source everyday desktop utilities that take on commercial utility software.",
       "url": "https://thedesigntools.site/clones/category/utilities/",
       "indexable": true,
-      "reviewed_clones": 2
+      "reviewed_clones": 5
     }
   ],
   "apps": [
     {
+      "slug": "abaqus",
+      "name": "Abaqus",
+      "url": "https://thedesigntools.site/clones/abaqus/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "acrobat",
+      "name": "Acrobat",
+      "url": "https://thedesigntools.site/clones/acrobat/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "after-effects",
+      "name": "After Effects",
+      "url": "https://thedesigntools.site/clones/after-effects/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "animate",
+      "name": "Animate",
+      "url": "https://thedesigntools.site/clones/animate/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "arc",
+      "name": "Arc",
+      "url": "https://thedesigntools.site/clones/arc/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
       "slug": "autocad",
       "name": "AutoCAD",
       "url": "https://thedesigntools.site/clones/autocad/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "burp-suite",
+      "name": "Burp Suite",
+      "url": "https://thedesigntools.site/clones/burp-suite/",
       "indexable": false,
       "reviewed_clones": 1
     },
@@ -105,11 +147,18 @@
       "reviewed_clones": 2
     },
     {
+      "slug": "discord",
+      "name": "Discord",
+      "url": "https://thedesigntools.site/clones/discord/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
       "slug": "figma",
       "name": "Figma",
       "url": "https://thedesigntools.site/clones/figma/",
       "indexable": true,
-      "reviewed_clones": 2
+      "reviewed_clones": 4
     },
     {
       "slug": "file-explorer",
@@ -119,9 +168,23 @@
       "reviewed_clones": 1
     },
     {
+      "slug": "fl-studio",
+      "name": "FL Studio",
+      "url": "https://thedesigntools.site/clones/fl-studio/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
       "slug": "fusion-360",
       "name": "Fusion 360",
       "url": "https://thedesigntools.site/clones/fusion-360/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "indesign",
+      "name": "InDesign",
+      "url": "https://thedesigntools.site/clones/indesign/",
       "indexable": false,
       "reviewed_clones": 1
     },
@@ -136,13 +199,20 @@
       "slug": "lightroom",
       "name": "Lightroom",
       "url": "https://thedesigntools.site/clones/lightroom/",
-      "indexable": false,
-      "reviewed_clones": 1
+      "indexable": true,
+      "reviewed_clones": 2
     },
     {
       "slug": "linktree",
       "name": "Linktree",
       "url": "https://thedesigntools.site/clones/linktree/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "logi-options-plus",
+      "name": "Logi Options+",
+      "url": "https://thedesigntools.site/clones/logi-options-plus/",
       "indexable": false,
       "reviewed_clones": 1
     },
@@ -154,11 +224,39 @@
       "reviewed_clones": 2
     },
     {
+      "slug": "miro",
+      "name": "Miro",
+      "url": "https://thedesigntools.site/clones/miro/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "url": "https://thedesigntools.site/clones/notion/",
+      "indexable": true,
+      "reviewed_clones": 2
+    },
+    {
       "slug": "photoshop",
       "name": "Photoshop",
       "url": "https://thedesigntools.site/clones/photoshop/",
       "indexable": true,
-      "reviewed_clones": 3
+      "reviewed_clones": 4
+    },
+    {
+      "slug": "powerpoint",
+      "name": "PowerPoint",
+      "url": "https://thedesigntools.site/clones/powerpoint/",
+      "indexable": false,
+      "reviewed_clones": 1
+    },
+    {
+      "slug": "revit",
+      "name": "Revit",
+      "url": "https://thedesigntools.site/clones/revit/",
+      "indexable": false,
+      "reviewed_clones": 1
     },
     {
       "slug": "sibelius",
@@ -191,6 +289,170 @@
   ],
   "clones": [
     {
+      "id": 16078,
+      "name": "AniCraft",
+      "slug": "anicraft",
+      "repository": "storytold/anicraft",
+      "repository_url": "https://github.com/storytold/anicraft",
+      "category": {
+        "slug": "video",
+        "name": "Video",
+        "url": "https://thedesigntools.site/clones/category/video/"
+      },
+      "original_app": {
+        "slug": "animate",
+        "name": "Animate"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 728,
+      "forks": 318,
+      "contributors": 45,
+      "pushed_at": "2026-12-25T15:49:57Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "anicraft Nightly v0.3.0-nightly.20261225.51719926122.1.g863aabceaca5",
+        "published_at": "2026-12-25T05:29:09Z",
+        "url": "https://github.com/storytold/anicraft/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": ".fla",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 94,
+      "summary": "Open-source 2D vector animation studio in Rust with timeline, layers, keyframes and claimed .fla support.",
+      "drawbacks": [
+        "README warns it is early alpha and not yet for production animation work",
+        ".fla compatibility is a project claim and has not been independently tested here",
+        "Animate's ActionScript and ExtendScript ecosystems are not claimed as supported"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/anicraft/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16052,
+      "name": "AppFlowy",
+      "slug": "appflowy",
+      "repository": "appflowy-io/appflowy",
+      "repository_url": "https://github.com/appflowy-io/appflowy",
+      "category": {
+        "slug": "office",
+        "name": "Office",
+        "url": "https://thedesigntools.site/clones/category/office/"
+      },
+      "original_app": {
+        "slug": "notion",
+        "name": "Notion"
+      },
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "stars": 80893,
+      "forks": 6533,
+      "contributors": 382,
+      "pushed_at": "2026-12-23",
+      "activity": "active",
+      "latest_release": {
+        "tag": "0.16.0",
+        "published_at": "2026-12-23",
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/latest"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 1,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Open-source collaborative workspace whose README names Notion as the commercial reference; docs, wikis and AI features with local data control.",
+      "drawbacks": [
+        "Notion import/export parity is not claimed; complex databases may not transfer cleanly.",
+        "Self-hosting and AI provider setup add configuration work.",
+        "AGPL-3.0 licence; cloud service terms are separate from the repository."
+      ],
+      "screenshot": null,
+      "tool_url": "",
+      "last_checked": "2026-12-25 15:12:30"
+    },
+    {
+      "id": 16082,
+      "name": "BIMCraft",
+      "slug": "bimcraft",
+      "repository": "IPedrax/BIMCraft",
+      "repository_url": "https://github.com/IPedrax/BIMCraft",
+      "category": {
+        "slug": "3d-cad",
+        "name": "3D & CAD",
+        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+      },
+      "original_app": {
+        "slug": "revit",
+        "name": "Revit"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 1526,
+      "forks": 265,
+      "contributors": 50,
+      "pushed_at": "2026-12-21T12:06:19Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "BIMCraft v1.0.0-pre.1",
+        "published_at": "2026-12-09T22:39:04Z",
+        "url": "https://github.com/IPedrax/BIMCraft/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 97,
+      "summary": "Open-source building information modelling app in Rust that models a building from one model and reads and writes IFC.",
+      "drawbacks": [
+        "README labels it early, fast development (version 0.12)",
+        "No Revit .rvt project-file or Revit plug-in compatibility is claimed; IFC is the documented exchange format",
+        "IFC round-tripping on complex real projects has not been independently tested here"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/bimcraft/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
       "id": 15962,
       "name": "Cal.com (Cal.diy)",
       "slug": "cal-com-cal-diy",
@@ -207,10 +469,10 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 51056,
-      "forks": 16001,
+      "stars": 51084,
+      "forks": 16008,
       "contributors": 989,
-      "pushed_at": "2026-11-13T19:35:07Z",
+      "pushed_at": "2026-12-25T12:21:41Z",
       "activity": "active",
       "latest_release": {
         "tag": "v6.2.0",
@@ -228,7 +490,7 @@
         "files": 0,
         "mention": 0
       },
-      "quality_score": 89,
+      "quality_score": 94,
       "summary": "Open-source community edition of Cal.com for self-hosting a scheduling instance; the canonical repository is now calcom/cal.diy.",
       "drawbacks": [
         "The README warns that Cal.diy is strictly recommended for personal, non-production use and that self-hosting requires advanced server, database and security knowledge.",
@@ -237,7 +499,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/cal-com/",
-      "last_checked": "2026-12-23 13:26:56"
+      "last_checked": "2026-12-25 13:27:06"
     },
     {
       "id": 15973,
@@ -256,15 +518,15 @@
       },
       "language": "Swift",
       "license": "MIT",
-      "stars": 19383,
-      "forks": 1931,
+      "stars": 19438,
+      "forks": 1940,
       "contributors": 27,
-      "pushed_at": "2026-12-22T02:11:11Z",
+      "pushed_at": "2026-12-25T07:32:29Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v2.1.1",
-        "published_at": "2026-12-22T02:11:09Z",
-        "url": "https://github.com/robbietilton/Compositor/releases/tag/v2.1.1"
+        "tag": "v2.2.1",
+        "published_at": "2026-12-25T07:32:28Z",
+        "url": "https://github.com/robbietilton/Compositor/releases/tag/v2.2.1"
       },
       "platforms": [
         "macOS"
@@ -293,7 +555,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/compositor/",
-      "last_checked": "2026-12-23 13:26:57"
+      "last_checked": "2026-12-25 13:27:06"
     },
     {
       "id": 15976,
@@ -312,10 +574,10 @@
       },
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 29315,
-      "forks": 3566,
+      "stars": 29660,
+      "forks": 3619,
       "contributors": 67,
-      "pushed_at": "2026-12-23T11:12:21Z",
+      "pushed_at": "2026-12-25T07:25:56Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.2.14",
@@ -346,7 +608,337 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/concat/",
-      "last_checked": "2026-12-23 13:27:00"
+      "last_checked": "2026-12-25 13:27:10"
+    },
+    {
+      "id": 16086,
+      "name": "Cra",
+      "slug": "cra",
+      "repository": "VictorKildahl/cra",
+      "repository_url": "https://github.com/VictorKildahl/cra",
+      "category": {
+        "slug": "utilities",
+        "name": "Utilities",
+        "url": "https://thedesigntools.site/clones/category/utilities/"
+      },
+      "original_app": {
+        "slug": "arc",
+        "name": "Arc"
+      },
+      "language": "Swift",
+      "license": "MIT",
+      "stars": 1854,
+      "forks": 248,
+      "contributors": 117,
+      "pushed_at": "2026-12-25T19:24:13Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "Engine 159.0.8154.113",
+        "published_at": "2026-12-25T12:54:31Z",
+        "url": "https://github.com/VictorKildahl/cra/releases/latest"
+      },
+      "platforms": [
+        "Mac"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 97,
+      "summary": "Open-source native macOS browser with Arc's sidebar of spaces, pinned tabs, favorites and split view, plus one-step Arc import.",
+      "drawbacks": [
+        "macOS and iOS only; no Windows or Linux build is published",
+        "Arc Boosts, Easy On the Eyes and full Arc Sync parity are not claimed",
+        "Arc import is described by the project and has not been independently tested on a large profile"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/cra/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16051,
+      "name": "darktable",
+      "slug": "darktable",
+      "repository": "darktable-org/darktable",
+      "repository_url": "https://github.com/darktable-org/darktable",
+      "category": {
+        "slug": "photo",
+        "name": "Photo",
+        "url": "https://thedesigntools.site/clones/category/photo/"
+      },
+      "original_app": {
+        "slug": "lightroom",
+        "name": "Lightroom"
+      },
+      "language": "C",
+      "license": "GPL-3.0",
+      "stars": 13826,
+      "forks": 1567,
+      "contributors": 758,
+      "pushed_at": "2026-12-25",
+      "activity": "active",
+      "latest_release": {
+        "tag": "release-5.8.0",
+        "published_at": "2026-12-21",
+        "url": "https://github.com/darktable-org/darktable/releases/latest"
+      },
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 1,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Open-source photography workflow and RAW developer whose README explicitly names Adobe Lightroom as the commercial reference.",
+      "drawbacks": [
+        "Not a Lightroom catalog clone: XMP sidecar workflow differs from Lightroom's .lrcat catalog.",
+        "No Lightroom preset or plug-in compatibility is claimed.",
+        "Interface and module names are not a literal copy of Lightroom."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/darktable/",
+      "last_checked": "2026-12-25 15:12:30"
+    },
+    {
+      "id": 16081,
+      "name": "DeckCraft",
+      "slug": "deckcraft",
+      "repository": "storytold/deckcraft",
+      "repository_url": "https://github.com/storytold/deckcraft",
+      "category": {
+        "slug": "office",
+        "name": "Office",
+        "url": "https://thedesigntools.site/clones/category/office/"
+      },
+      "original_app": {
+        "slug": "powerpoint",
+        "name": "PowerPoint"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 5277,
+      "forks": 2994,
+      "contributors": 117,
+      "pushed_at": "2026-12-25T00:34:27Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "DeckCraft v0.21.0 (prerelease candidate)",
+        "published_at": "2026-12-25T17:22:58Z",
+        "url": "https://github.com/storytold/deckcraft/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": ".pptx",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 0
+      },
+      "quality_score": 97,
+      "summary": "Open-source presentation and slide designer in pure Rust that opens and saves .pptx files.",
+      "drawbacks": [
+        "README labels DeckCraft alpha, heading for beta",
+        ".pptx compatibility with complex animations, macros and embedded objects is not verified here",
+        "PowerPoint add-ins and co-authoring services are not claimed as supported"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/deckcraft/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16075,
+      "name": "desigma",
+      "slug": "desigma",
+      "repository": "deepfounder-ai/desigma",
+      "repository_url": "https://github.com/deepfounder-ai/desigma",
+      "category": {
+        "slug": "design",
+        "name": "Design",
+        "url": "https://thedesigntools.site/clones/category/design/"
+      },
+      "original_app": {
+        "slug": "figma",
+        "name": "Figma"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 1397,
+      "forks": 150,
+      "contributors": 14,
+      "pushed_at": "2026-12-20T14:57:14Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.1.0-alpha.30",
+        "published_at": "2026-12-14T15:20:23Z",
+        "url": "https://github.com/deepfounder-ai/desigma/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [
+        {
+          "name": ".fig",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 94,
+      "summary": "Local-first, open-source interface design tool in Rust that imports Figma files and offers frames, auto layout, components and prototyping.",
+      "drawbacks": [
+        "README marks the project as early alpha and notes there is no one-click installer yet",
+        "Figma file fidelity and plug-in compatibility are project claims needing testing on real files",
+        "Motion data lives in .desigma files and REST JSON export, not Figma's animation format"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/desigma/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16076,
+      "name": "DesignCraft",
+      "slug": "designcraft",
+      "repository": "storytold/designcraft",
+      "repository_url": "https://github.com/storytold/designcraft",
+      "category": {
+        "slug": "design",
+        "name": "Design",
+        "url": "https://thedesigntools.site/clones/category/design/"
+      },
+      "original_app": {
+        "slug": "indesign",
+        "name": "InDesign"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 5657,
+      "forks": 3761,
+      "contributors": 182,
+      "pushed_at": "2026-12-25T01:22:54Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "designcraft Nightly v0.23.0-nightly.20261225.51703166280.1.g2031c067ee96",
+        "published_at": "2026-12-25T04:09:38Z",
+        "url": "https://github.com/storytold/designcraft/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": ".idml",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 0
+      },
+      "quality_score": 97,
+      "summary": "Open-source desktop publishing and page-layout studio in Rust with familiar tools, menus, panels and .idml support.",
+      "drawbacks": [
+        "README and roadmap label the project pre-alpha / early development",
+        ".idml compatibility is claimed by the project and has not been independently round-trip tested",
+        "InDesign plug-ins and print-production colour workflows are not claimed as compatible"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/designcraft/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16053,
+      "name": "Docmost",
+      "slug": "docmost",
+      "repository": "docmost/docmost",
+      "repository_url": "https://github.com/docmost/docmost",
+      "category": {
+        "slug": "office",
+        "name": "Office",
+        "url": "https://thedesigntools.site/clones/category/office/"
+      },
+      "original_app": {
+        "slug": "notion",
+        "name": "Notion"
+      },
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "stars": 22739,
+      "forks": 1758,
+      "contributors": 55,
+      "pushed_at": "2026-12-24",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.98.2",
+        "published_at": "2026-12-19",
+        "url": "https://github.com/docmost/docmost/releases/latest"
+      },
+      "platforms": [
+        "Web",
+        "Self-hosted (Docker)"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 1,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Open-source collaborative wiki and documentation software described in its repository as an alternative to Confluence and Notion.",
+      "drawbacks": [
+        "Bases (table, kanban, calendar, timeline) and several integrations are paid features in the cloud product.",
+        "Notion file-format parity is not claimed.",
+        "Self-hosting requires Docker, PostgreSQL and Redis."
+      ],
+      "screenshot": null,
+      "tool_url": "",
+      "last_checked": "2026-12-25 15:12:30"
     },
     {
       "id": 15963,
@@ -400,6 +992,164 @@
       "last_checked": "2026-12-24 13:29:38"
     },
     {
+      "id": 16077,
+      "name": "EffectCraft",
+      "slug": "effectcraft",
+      "repository": "storytold/effectcraft",
+      "repository_url": "https://github.com/storytold/effectcraft",
+      "category": {
+        "slug": "video",
+        "name": "Video",
+        "url": "https://thedesigntools.site/clones/category/video/"
+      },
+      "original_app": {
+        "slug": "after-effects",
+        "name": "After Effects"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 10182,
+      "forks": 4910,
+      "contributors": 191,
+      "pushed_at": "2026-12-25T17:28:04Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "effectcraft Nightly v0.27.0-nightly.20261225.51801264536.1.ge04ffd4da62b",
+        "published_at": "2026-12-25T16:44:09Z",
+        "url": "https://github.com/storytold/effectcraft/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Open-source motion graphics and visual effects studio in Rust with keyframes, effects, 3D cameras and a render queue.",
+      "drawbacks": [
+        "README states EffectCraft is in alpha and tracks target-app parity honestly",
+        "No After Effects project-file (.aep) compatibility is claimed",
+        "README notes a Linux Wayland file drag-and-drop limitation in the current native backend"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/effectcraft/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16055,
+      "name": "Excalidraw",
+      "slug": "excalidraw",
+      "repository": "excalidraw/excalidraw",
+      "repository_url": "https://github.com/excalidraw/excalidraw",
+      "category": {
+        "slug": "design",
+        "name": "Design",
+        "url": "https://thedesigntools.site/clones/category/design/"
+      },
+      "original_app": {
+        "slug": "miro",
+        "name": "Miro"
+      },
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 138051,
+      "forks": 16753,
+      "contributors": 382,
+      "pushed_at": "2026-12-23",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.18.1",
+        "published_at": "2026-04-21",
+        "url": "https://github.com/excalidraw/excalidraw/releases/latest"
+      },
+      "platforms": [
+        "Web",
+        "Self-hosted"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 0,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 0
+      },
+      "quality_score": 84,
+      "summary": "Open-source virtual whiteboard for hand-drawn-style diagrams and sketching. Independent alternative to Miro, not a Miro board clone.",
+      "drawbacks": [
+        "No Miro board import and no Miro feature parity claimed.",
+        "Browser-local storage by default; work can be lost if browser storage is cleared unless saved to a file or self-hosted.",
+        "The repository README does not name Miro; closeness mention point is withheld."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/excalidraw/",
+      "last_checked": "2026-12-25 15:12:30"
+    },
+    {
+      "id": 16083,
+      "name": "FieldCraft",
+      "slug": "fieldcraft",
+      "repository": "tangency-labs/fieldcraft",
+      "repository_url": "https://github.com/tangency-labs/fieldcraft",
+      "category": {
+        "slug": "3d-cad",
+        "name": "3D & CAD",
+        "url": "https://thedesigntools.site/clones/category/3d-cad/"
+      },
+      "original_app": {
+        "slug": "abaqus",
+        "name": "Abaqus"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 1092,
+      "forks": 171,
+      "contributors": 46,
+      "pushed_at": "2026-12-25T18:00:27Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "FieldCraft v0.11.0-nightly.20261223.356.1 (nightly)",
+        "published_at": "2026-12-23T12:56:28Z",
+        "url": "https://github.com/tangency-labs/fieldcraft/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 97,
+      "summary": "Open-source clean-room CAE application in Rust that meshes a part and solves stress, heat and flow, with Abaqus deck support.",
+      "drawbacks": [
+        "README describes status as early but working end to end, with some result views still unfinished",
+        "Abaqus .inp/.odb project compatibility and solver parity are not independently verified here",
+        "Engineering results should be validated before use in safety-critical work"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/fieldcraft/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
       "id": 15933,
       "name": "FigCraft",
       "slug": "figcraft",
@@ -416,10 +1166,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 6219,
-      "forks": 2169,
-      "contributors": 227,
-      "pushed_at": "2026-12-24T11:06:43Z",
+      "stars": 6232,
+      "forks": 2173,
+      "contributors": 228,
+      "pushed_at": "2026-12-25T11:14:01Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.21.0",
@@ -460,7 +1210,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/storytold/figcraft/main/docs/images/shot-1-hero.png",
       "tool_url": "https://thedesigntools.site/tools/figcraft/",
-      "last_checked": "2026-12-24 13:29:34"
+      "last_checked": "2026-12-25 13:27:18"
     },
     {
       "id": 15959,
@@ -531,15 +1281,15 @@
       },
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 15835,
-      "forks": 2100,
-      "contributors": 118,
-      "pushed_at": "2026-12-24T12:21:28Z",
+      "stars": 15911,
+      "forks": 2114,
+      "contributors": 122,
+      "pushed_at": "2026-12-25T06:47:24Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.15.259",
-        "published_at": "2026-12-21T20:48:21Z",
-        "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.259"
+        "tag": "v0.15.549",
+        "published_at": "2026-12-24T15:31:04Z",
+        "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.549"
       },
       "platforms": [
         "macOS",
@@ -570,7 +1320,60 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/genoffice/",
-      "last_checked": "2026-12-24 13:29:24"
+      "last_checked": "2026-12-25 13:27:10"
+    },
+    {
+      "id": 16084,
+      "name": "Haven",
+      "slug": "haven",
+      "repository": "ancsemi/Haven",
+      "repository_url": "https://github.com/ancsemi/Haven",
+      "category": {
+        "slug": "services",
+        "name": "Services",
+        "url": "https://thedesigntools.site/clones/category/services/"
+      },
+      "original_app": {
+        "slug": "discord",
+        "name": "Discord"
+      },
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "stars": 1312,
+      "forks": 138,
+      "contributors": 32,
+      "pushed_at": "2026-12-24T18:00:38Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "Haven 4.34.0-beta.2",
+        "published_at": "2026-12-24T18:01:31Z",
+        "url": "https://github.com/ancsemi/Haven/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 97,
+      "summary": "Self-hosted, open-source private chat server with channels, direct messages and voice, described as a Discord alternative.",
+      "drawbacks": [
+        "One person must run and maintain the server; joining is by code rather than a public directory",
+        "Self-hosting requires your own machine, Node.js and network configuration",
+        "Discord bot, server discovery and account migration are not claimed as compatible"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/haven/",
+      "last_checked": "2026-12-25 20:32:05"
     },
     {
       "id": 15960,
@@ -651,7 +1454,7 @@
       },
       "language": "PHP",
       "license": "AGPL-3.0",
-      "stars": 4001,
+      "stars": 4002,
       "forks": 452,
       "contributors": 46,
       "pushed_at": "2026-12-18T18:21:03Z",
@@ -683,7 +1486,65 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/linkstack/",
-      "last_checked": "2026-12-24 13:29:29"
+      "last_checked": "2026-12-25 13:27:14"
+    },
+    {
+      "id": 16079,
+      "name": "LYNX",
+      "slug": "lynx",
+      "repository": "Ka1-S/LYNX-SHARE",
+      "repository_url": "https://github.com/Ka1-S/LYNX-SHARE",
+      "category": {
+        "slug": "audio",
+        "name": "Audio",
+        "url": "https://thedesigntools.site/clones/category/audio/"
+      },
+      "original_app": {
+        "slug": "fl-studio",
+        "name": "FL Studio"
+      },
+      "language": "C++",
+      "license": "AGPL-3.0",
+      "stars": 1376,
+      "forks": 169,
+      "contributors": 13,
+      "pushed_at": "2026-12-25T02:44:58Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "LYNX SHARE 0.1.35-beta",
+        "published_at": "2026-12-25T03:03:47Z",
+        "url": "https://github.com/Ka1-S/LYNX-SHARE/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [
+        {
+          "name": ".flp",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 94,
+      "summary": "Open-source DAW offering FL Studio-style patterns, Piano Roll, Playlist and Mixer plus claimed .flp project support.",
+      "drawbacks": [
+        "README labels the current release beta rather than stable",
+        ".flp project compatibility is a project claim and should be tested on your own songs",
+        "AGPL-3.0 obligations may matter for organisations distributing modified versions"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/lynx/",
+      "last_checked": "2026-12-25 20:32:05"
     },
     {
       "id": 15957,
@@ -702,10 +1563,10 @@
       },
       "language": "C++",
       "license": "GPL-3.0-only",
-      "stars": 15666,
-      "forks": 3512,
+      "stars": 15671,
+      "forks": 3513,
       "contributors": 578,
-      "pushed_at": "2026-12-24T11:52:24Z",
+      "pushed_at": "2026-12-25T08:10:34Z",
       "activity": "active",
       "latest_release": {
         "tag": "v4.7.8",
@@ -735,7 +1596,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/musescore-studio/",
-      "last_checked": "2026-12-24 13:29:35"
+      "last_checked": "2026-12-25 13:27:20"
     },
     {
       "id": 15958,
@@ -811,8 +1672,8 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 100980,
-      "forks": 10148,
+      "stars": 101056,
+      "forks": 10151,
       "contributors": 101,
       "pushed_at": "2026-09-24T09:24:44Z",
       "activity": "slow",
@@ -841,7 +1702,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/opencut/",
-      "last_checked": "2026-12-24 13:29:34"
+      "last_checked": "2026-12-25 13:27:19"
     },
     {
       "id": 15979,
@@ -860,15 +1721,15 @@
       },
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 16975,
-      "forks": 1683,
-      "contributors": 420,
-      "pushed_at": "2026-12-24T12:17:20Z",
+      "stars": 17140,
+      "forks": 1710,
+      "contributors": 435,
+      "pushed_at": "2026-12-25T11:09:17Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.1.62",
-        "published_at": "2026-12-21T00:14:25Z",
-        "url": "https://github.com/l0ng-ai/openidea/releases/tag/v0.1.62"
+        "tag": "v0.1.63",
+        "published_at": "2026-12-24T23:03:51Z",
+        "url": "https://github.com/l0ng-ai/openidea/releases/tag/v0.1.63"
       },
       "platforms": [
         "macOS",
@@ -894,7 +1755,60 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openidea/",
-      "last_checked": "2026-12-24 13:29:29"
+      "last_checked": "2026-12-25 13:27:13"
+    },
+    {
+      "id": 16085,
+      "name": "OpenLogi",
+      "slug": "openlogi",
+      "repository": "AprilNEA/OpenLogi",
+      "repository_url": "https://github.com/AprilNEA/OpenLogi",
+      "category": {
+        "slug": "utilities",
+        "name": "Utilities",
+        "url": "https://thedesigntools.site/clones/category/utilities/"
+      },
+      "original_app": {
+        "slug": "logi-options-plus",
+        "name": "Logi Options+"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 27660,
+      "forks": 1136,
+      "contributors": 194,
+      "pushed_at": "2026-12-24T15:16:27Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "v0.9.1-beta.144",
+        "published_at": "2026-11-13T07:17:50Z",
+        "url": "https://github.com/AprilNEA/OpenLogi/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 100,
+      "summary": "Native, local-first Rust app to configure Logitech mice, keyboards and webcams without an account.",
+      "drawbacks": [
+        "README warns OpenLogi is under active development and not yet stable; features and config may change",
+        "Device support depends on HID++ / UVC implementation, so not every Logitech peripheral is guaranteed",
+        "Logi Options+ configuration profiles and cloud sync are not claimed as compatible"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/openlogi/",
+      "last_checked": "2026-12-25 20:32:05"
     },
     {
       "id": 15975,
@@ -913,15 +1827,15 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 11024,
-      "forks": 1205,
+      "stars": 11082,
+      "forks": 1216,
       "contributors": 112,
-      "pushed_at": "2026-12-23T12:21:07Z",
+      "pushed_at": "2026-12-25T11:46:30Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.18.0",
-        "published_at": "2026-12-06T19:52:35Z",
-        "url": "https://github.com/open-pencil/open-pencil/releases/tag/v0.18.0"
+        "tag": "v0.19.0",
+        "published_at": "2026-12-24T09:37:02Z",
+        "url": "https://github.com/open-pencil/open-pencil/releases/tag/v0.19.0"
       },
       "platforms": [
         "macOS",
@@ -956,7 +1870,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openpencil/",
-      "last_checked": "2026-12-23 13:26:59"
+      "last_checked": "2026-12-25 13:27:09"
     },
     {
       "id": 15932,
@@ -1012,7 +1926,228 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/yuanzhixiang/openphoto/main/docs/images/hero.png",
       "tool_url": "https://thedesigntools.site/tools/openphoto/",
-      "last_checked": "2026-12-24 13:29:32"
+      "last_checked": "2026-12-25 13:27:17"
+    },
+    {
+      "id": 16087,
+      "name": "OpenTRAP",
+      "slug": "opentrap",
+      "repository": "open-web-security/open-suite",
+      "repository_url": "https://github.com/open-web-security/open-suite",
+      "category": {
+        "slug": "utilities",
+        "name": "Utilities",
+        "url": "https://thedesigntools.site/clones/category/utilities/"
+      },
+      "original_app": {
+        "slug": "burp-suite",
+        "name": "Burp Suite"
+      },
+      "language": "Java",
+      "license": "AGPL-3.0",
+      "stars": 3337,
+      "forks": 380,
+      "contributors": 23,
+      "pushed_at": "2026-12-25T17:21:06Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "Open Suite 20261225-174815",
+        "published_at": "2026-12-25T18:03:38Z",
+        "url": "https://github.com/open-web-security/open-suite/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 0,
+        "mention": 1
+      },
+      "quality_score": 94,
+      "summary": "Free, open-source web security testing suite built on the ZAP engine with an intercepting proxy, Repeater, Intruder and scanner.",
+      "drawbacks": [
+        "Built on OWASP ZAP rather than Burp's extension ecosystem; Burp extensions are not compatible",
+        "No Burp Suite project-file compatibility is claimed",
+        "AGPL-3.0 obligations may matter for organisations distributing modified versions"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/opentrap/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16074,
+      "name": "Patchy",
+      "slug": "patchy",
+      "repository": "SethRobinson/Patchy",
+      "repository_url": "https://github.com/SethRobinson/Patchy",
+      "category": {
+        "slug": "photo",
+        "name": "Photo",
+        "url": "https://thedesigntools.site/clones/category/photo/"
+      },
+      "original_app": {
+        "slug": "photoshop",
+        "name": "Photoshop"
+      },
+      "language": "C++",
+      "license": "MIT",
+      "stars": 1371,
+      "forks": 82,
+      "contributors": 9,
+      "pushed_at": "2026-12-24T03:10:08Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "Patchy 1.61",
+        "published_at": "2026-12-24T03:09:21Z",
+        "url": "https://github.com/SethRobinson/Patchy/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": "PSD / PSB",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 4,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 1
+      },
+      "quality_score": 90,
+      "summary": "Free, open-source image editor focused on accurate layered PSD/PSB compatibility and Photoshop-familiar shortcuts.",
+      "drawbacks": [
+        "Format support does not imply every source feature stays editable; the README points to its compatibility notes",
+        "The macOS Intel .dmg is an experimental test build",
+        "PSD/PSB round-tripping is a project claim and has not been independently tested here"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/patchy/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16080,
+      "name": "PdfCraft",
+      "slug": "pdfcraft",
+      "repository": "storytold/pdfcraft",
+      "repository_url": "https://github.com/storytold/pdfcraft",
+      "category": {
+        "slug": "office",
+        "name": "Office",
+        "url": "https://thedesigntools.site/clones/category/office/"
+      },
+      "original_app": {
+        "slug": "acrobat",
+        "name": "Acrobat"
+      },
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 24448,
+      "forks": 8208,
+      "contributors": 381,
+      "pushed_at": "2026-12-25T16:47:10Z",
+      "activity": "active",
+      "latest_release": {
+        "tag": "pdfcraft Nightly v0.23.2-nightly.20261225.51752527494.1.g5843caa8a976",
+        "published_at": "2026-12-25T10:06:03Z",
+        "url": "https://github.com/storytold/pdfcraft/releases/latest"
+      },
+      "platforms": [
+        "Windows",
+        "Mac",
+        "Linux"
+      ],
+      "install_difficulty": "Easy",
+      "formats": [
+        {
+          "name": ".pdf",
+          "status": "claimed"
+        }
+      ],
+      "closeness": {
+        "score": 3,
+        "max": 4,
+        "layout": 1,
+        "menus": 1,
+        "files": 1,
+        "mention": 0
+      },
+      "quality_score": 100,
+      "summary": "Open-source PDF reader and editor in pure Rust to read, organise, combine, split and secure PDFs.",
+      "drawbacks": [
+        "README describes PdfCraft as alpha and reports that fuzzing still finds crashes on hostile files",
+        "No Acrobat-specific plug-in, form-authoring or e-signature parity is claimed",
+        "PDF feature fidelity has not been benchmarked side by side here"
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/pdfcraft/",
+      "last_checked": "2026-12-25 20:32:05"
+    },
+    {
+      "id": 16054,
+      "name": "Penpot",
+      "slug": "penpot",
+      "repository": "penpot/penpot",
+      "repository_url": "https://github.com/penpot/penpot",
+      "category": {
+        "slug": "design",
+        "name": "Design",
+        "url": "https://thedesigntools.site/clones/category/design/"
+      },
+      "original_app": {
+        "slug": "figma",
+        "name": "Figma"
+      },
+      "language": "Clojure",
+      "license": "MPL-2.0",
+      "stars": 63760,
+      "forks": 4594,
+      "contributors": 394,
+      "pushed_at": "2026-12-25",
+      "activity": "active",
+      "latest_release": {
+        "tag": "2.20.0",
+        "published_at": "2026-12-09",
+        "url": "https://github.com/penpot/penpot/releases/latest"
+      },
+      "platforms": [
+        "Web",
+        "Self-hosted (Docker)"
+      ],
+      "install_difficulty": "Medium",
+      "formats": [],
+      "closeness": {
+        "score": 0,
+        "max": 4,
+        "layout": 0,
+        "menus": 0,
+        "files": 0,
+        "mention": 0
+      },
+      "quality_score": 100,
+      "summary": "Open-source design platform for product teams with UI design, prototypes, design tokens and open standards (CSS, HTML, SVG, JSON). Independent alternative to Figma, not a Figma file clone.",
+      "drawbacks": [
+        "Does not open Figma .fig files; uses its own open file format.",
+        "The repository README does not name Figma; closeness mention point is withheld.",
+        "Self-hosting requires Docker, PostgreSQL and Redis."
+      ],
+      "screenshot": null,
+      "tool_url": "https://thedesigntools.site/tools/penpot/",
+      "last_checked": "2026-12-25 15:12:30"
     },
     {
       "id": 15931,
@@ -1031,10 +2166,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 85803,
-      "forks": 14845,
-      "contributors": 766,
-      "pushed_at": "2026-12-24T12:29:25Z",
+      "stars": 85922,
+      "forks": 14859,
+      "contributors": 771,
+      "pushed_at": "2026-12-25T12:22:42Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.24.6",
@@ -1075,7 +2210,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg",
       "tool_url": "https://thedesigntools.site/tools/photocraft-artcraft/",
-      "last_checked": "2026-12-24 13:29:32"
+      "last_checked": "2026-12-25 13:27:16"
     },
     {
       "id": 15974,
@@ -1094,10 +2229,10 @@
       },
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 11647,
-      "forks": 738,
+      "stars": 11691,
+      "forks": 746,
       "contributors": 122,
-      "pushed_at": "2026-12-22T22:38:57Z",
+      "pushed_at": "2026-12-25T12:25:13Z",
       "activity": "active",
       "latest_release": {
         "tag": "v1.7.4",
@@ -1133,7 +2268,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/rapidraw/",
-      "last_checked": "2026-12-23 13:26:58"
+      "last_checked": "2026-12-25 13:27:07"
     },
     {
       "id": 15981,
@@ -1152,15 +2287,15 @@
       },
       "language": "Rust",
       "license": "MIT",
-      "stars": 20498,
-      "forks": 1223,
-      "contributors": 218,
-      "pushed_at": "2026-12-24T12:25:42Z",
+      "stars": 21390,
+      "forks": 1283,
+      "contributors": 254,
+      "pushed_at": "2026-12-25T12:24:40Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v1.3.3",
-        "published_at": "2026-12-22T08:49:44Z",
-        "url": "https://github.com/gelenmedya/rustyfiles/releases/tag/v1.3.3"
+        "tag": "v1.3.4",
+        "published_at": "2026-12-24T18:21:28Z",
+        "url": "https://github.com/gelenmedya/rustyfiles/releases/tag/v1.3.4"
       },
       "platforms": [
         "macOS",
@@ -1186,7 +2321,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/rustyfiles/",
-      "last_checked": "2026-12-24 13:29:30"
+      "last_checked": "2026-12-25 13:27:15"
     },
     {
       "id": 15978,
@@ -1205,15 +2340,15 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 22821,
-      "forks": 3340,
-      "contributors": 890,
-      "pushed_at": "2026-12-24T12:28:36Z",
+      "stars": 22927,
+      "forks": 3369,
+      "contributors": 904,
+      "pushed_at": "2026-12-25T11:43:09Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.71.0",
-        "published_at": "2026-12-24T04:55:14Z",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.71.0"
+        "tag": "v0.72.0",
+        "published_at": "2026-12-24T22:58:43Z",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.72.0"
       },
       "platforms": [
         "macOS",
@@ -1240,7 +2375,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/solidcraft-cad/",
-      "last_checked": "2026-12-24 13:29:27"
+      "last_checked": "2026-12-25 13:27:11"
     },
     {
       "id": 15961,
