@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T11:45:10+00:00",
-  "lastmod": "2026-12-25T20:32:05+00:00",
+  "generated_at": "2026-12-27T11:52:05+00:00",
+  "lastmod": "2026-12-26T13:27:35+00:00",
   "page": "https://thedesigntools.site/clones/",
   "how_it_works": "https://thedesigntools.site/clones/how-it-works/",
   "rust": "https://thedesigntools.site/clones/rust/",
@@ -469,9 +469,9 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 51084,
-      "forks": 16008,
-      "contributors": 989,
+      "stars": 51103,
+      "forks": 16016,
+      "contributors": 990,
       "pushed_at": "2026-12-25T12:21:41Z",
       "activity": "active",
       "latest_release": {
@@ -499,7 +499,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/cal-com/",
-      "last_checked": "2026-12-25 13:27:06"
+      "last_checked": "2026-12-26 13:27:26"
     },
     {
       "id": 15973,
@@ -518,7 +518,7 @@
       },
       "language": "Swift",
       "license": "MIT",
-      "stars": 19438,
+      "stars": 19452,
       "forks": 1940,
       "contributors": 27,
       "pushed_at": "2026-12-25T07:32:29Z",
@@ -555,7 +555,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/compositor/",
-      "last_checked": "2026-12-25 13:27:06"
+      "last_checked": "2026-12-26 13:27:25"
     },
     {
       "id": 15976,
@@ -574,10 +574,10 @@
       },
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 29660,
-      "forks": 3619,
+      "stars": 29798,
+      "forks": 3633,
       "contributors": 67,
-      "pushed_at": "2026-12-25T07:25:56Z",
+      "pushed_at": "2026-12-26T10:23:59Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.2.14",
@@ -608,7 +608,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/concat/",
-      "last_checked": "2026-12-25 13:27:10"
+      "last_checked": "2026-12-26 13:27:29"
     },
     {
       "id": 16086,
@@ -957,15 +957,15 @@
       },
       "language": "Pascal",
       "license": "GPL-2.0",
-      "stars": 4966,
-      "forks": 423,
-      "contributors": 85,
-      "pushed_at": "2026-12-23T19:51:24Z",
+      "stars": 4975,
+      "forks": 427,
+      "contributors": 86,
+      "pushed_at": "2026-12-26T10:29:34Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v1.2.12",
-        "published_at": "2026-12-12T09:37:10Z",
-        "url": "https://github.com/doublecmd/doublecmd/releases/tag/v1.2.12"
+        "tag": "v1.2.13",
+        "published_at": "2026-12-26T10:29:34Z",
+        "url": "https://github.com/doublecmd/doublecmd/releases/tag/v1.2.13"
       },
       "platforms": [
         "macOS",
@@ -989,7 +989,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/double-commander/",
-      "last_checked": "2026-12-24 13:29:38"
+      "last_checked": "2026-12-26 13:27:20"
     },
     {
       "id": 16077,
@@ -1229,10 +1229,10 @@
       },
       "language": "C++",
       "license": "LGPL-2.1",
-      "stars": 36883,
-      "forks": 6663,
-      "contributors": 1136,
-      "pushed_at": "2026-12-24T11:53:13Z",
+      "stars": 36985,
+      "forks": 6678,
+      "contributors": 1140,
+      "pushed_at": "2026-12-26T05:53:16Z",
       "activity": "active",
       "latest_release": {
         "tag": "26.3",
@@ -1262,7 +1262,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/freecad/",
-      "last_checked": "2026-12-24 13:29:37"
+      "last_checked": "2026-12-26 13:27:19"
     },
     {
       "id": 15977,
@@ -1281,10 +1281,10 @@
       },
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 15911,
-      "forks": 2114,
-      "contributors": 122,
-      "pushed_at": "2026-12-25T06:47:24Z",
+      "stars": 15965,
+      "forks": 2126,
+      "contributors": 125,
+      "pushed_at": "2026-12-26T04:33:32Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.15.549",
@@ -1320,7 +1320,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/genoffice/",
-      "last_checked": "2026-12-25 13:27:10"
+      "last_checked": "2026-12-26 13:27:30"
     },
     {
       "id": 16084,
@@ -1392,15 +1392,15 @@
       },
       "language": "C++",
       "license": "GPL-2.0-only",
-      "stars": 6748,
-      "forks": 1365,
+      "stars": 6757,
+      "forks": 1366,
       "contributors": 191,
-      "pushed_at": "2026-12-22T02:05:10Z",
+      "pushed_at": "2026-12-26T06:59:05Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v2.2.1.6",
-        "published_at": "2026-10-17T01:07:16Z",
-        "url": "https://github.com/LibreCAD/LibreCAD/releases/tag/v2.2.1.6"
+        "tag": "v2.2.1.7",
+        "published_at": "2026-12-25T21:34:21Z",
+        "url": "https://github.com/LibreCAD/LibreCAD/releases/tag/v2.2.1.7"
       },
       "platforms": [
         "macOS",
@@ -1426,7 +1426,7 @@
         "files": 1,
         "mention": 0
       },
-      "quality_score": 92,
+      "quality_score": 97,
       "summary": "Cross-platform 2D CAD drawing tool based on the QCAD community edition; its repository says it reads DXF/DWG and writes DXF/DWG/PDF/SVG.",
       "drawbacks": [
         "The README does not mention AutoCAD; the link is through the DXF/DWG formats named in the repository description.",
@@ -1435,7 +1435,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/librecad/",
-      "last_checked": "2026-12-24 13:29:39"
+      "last_checked": "2026-12-26 13:27:21"
     },
     {
       "id": 15980,
@@ -1454,7 +1454,7 @@
       },
       "language": "PHP",
       "license": "AGPL-3.0",
-      "stars": 4002,
+      "stars": 4003,
       "forks": 452,
       "contributors": 46,
       "pushed_at": "2026-12-18T18:21:03Z",
@@ -1486,7 +1486,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/linkstack/",
-      "last_checked": "2026-12-25 13:27:14"
+      "last_checked": "2026-12-26 13:27:34"
     },
     {
       "id": 16079,
@@ -1615,8 +1615,8 @@
       },
       "language": "",
       "license": "AGPL-3.0",
-      "stars": 6031,
-      "forks": 604,
+      "stars": 6049,
+      "forks": 610,
       "contributors": 15,
       "pushed_at": "2026-11-13T11:50:06Z",
       "activity": "active",
@@ -1645,7 +1645,7 @@
         "files": 1,
         "mention": 0
       },
-      "quality_score": 89,
+      "quality_score": 84,
       "summary": "Open-source desktop office suite for documents, spreadsheets, presentations, PDFs and PDF forms on Windows, Linux and macOS; the README lists DOCX, XLSX and PPTX support.",
       "drawbacks": [
         "AGPL-3.0 license — check your organisation's policy before deploying.",
@@ -1653,7 +1653,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/onlyoffice-desktop-editors/",
-      "last_checked": "2026-12-24 13:29:36"
+      "last_checked": "2026-12-26 13:27:18"
     },
     {
       "id": 15956,
@@ -1721,10 +1721,10 @@
       },
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 17140,
-      "forks": 1710,
-      "contributors": 435,
-      "pushed_at": "2026-12-25T11:09:17Z",
+      "stars": 17235,
+      "forks": 1729,
+      "contributors": 439,
+      "pushed_at": "2026-12-26T12:09:06Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.1.63",
@@ -1755,7 +1755,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openidea/",
-      "last_checked": "2026-12-25 13:27:13"
+      "last_checked": "2026-12-26 13:27:33"
     },
     {
       "id": 16085,
@@ -1827,10 +1827,10 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 11082,
-      "forks": 1216,
-      "contributors": 112,
-      "pushed_at": "2026-12-25T11:46:30Z",
+      "stars": 11103,
+      "forks": 1224,
+      "contributors": 113,
+      "pushed_at": "2026-12-26T03:11:49Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.19.0",
@@ -1870,7 +1870,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openpencil/",
-      "last_checked": "2026-12-25 13:27:09"
+      "last_checked": "2026-12-26 13:27:28"
     },
     {
       "id": 15932,
@@ -2229,10 +2229,10 @@
       },
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 11691,
+      "stars": 11712,
       "forks": 746,
       "contributors": 122,
-      "pushed_at": "2026-12-25T12:25:13Z",
+      "pushed_at": "2026-12-25T22:23:34Z",
       "activity": "active",
       "latest_release": {
         "tag": "v1.7.4",
@@ -2268,7 +2268,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/rapidraw/",
-      "last_checked": "2026-12-25 13:27:07"
+      "last_checked": "2026-12-26 13:27:27"
     },
     {
       "id": 15981,
@@ -2287,10 +2287,10 @@
       },
       "language": "Rust",
       "license": "MIT",
-      "stars": 21390,
-      "forks": 1283,
-      "contributors": 254,
-      "pushed_at": "2026-12-25T12:24:40Z",
+      "stars": 22609,
+      "forks": 1354,
+      "contributors": 276,
+      "pushed_at": "2026-12-26T12:23:39Z",
       "activity": "active",
       "latest_release": {
         "tag": "v1.3.4",
@@ -2321,7 +2321,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/rustyfiles/",
-      "last_checked": "2026-12-25 13:27:15"
+      "last_checked": "2026-12-26 13:27:35"
     },
     {
       "id": 15978,
@@ -2340,15 +2340,15 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 22927,
-      "forks": 3369,
-      "contributors": 904,
-      "pushed_at": "2026-12-25T11:43:09Z",
+      "stars": 23031,
+      "forks": 3383,
+      "contributors": 921,
+      "pushed_at": "2026-12-26T12:22:51Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.72.0",
-        "published_at": "2026-12-24T22:58:43Z",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.72.0"
+        "tag": "v0.73.0",
+        "published_at": "2026-12-26T01:42:13Z",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.73.0"
       },
       "platforms": [
         "macOS",
@@ -2375,7 +2375,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/solidcraft-cad/",
-      "last_checked": "2026-12-25 13:27:11"
+      "last_checked": "2026-12-26 13:27:32"
     },
     {
       "id": 15961,
@@ -2394,8 +2394,8 @@
       },
       "language": "Shell",
       "license": "MIT",
-      "stars": 34611,
-      "forks": 1967,
+      "stars": 34625,
+      "forks": 1972,
       "contributors": 146,
       "pushed_at": "2026-12-17T00:28:41Z",
       "activity": "active",
@@ -2427,7 +2427,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/vscodium/",
-      "last_checked": "2026-12-24 13:29:42"
+      "last_checked": "2026-12-26 13:27:24"
     }
   ]
 }
