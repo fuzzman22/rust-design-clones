@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T11:52:05+00:00",
-  "lastmod": "2026-12-26T13:27:35+00:00",
+  "generated_at": "2026-12-28T14:27:56+00:00",
+  "lastmod": "2026-12-28T13:26:52+00:00",
   "page": "https://thedesigntools.site/clones/",
   "how_it_works": "https://thedesigntools.site/clones/how-it-works/",
   "rust": "https://thedesigntools.site/clones/rust/",
@@ -305,20 +305,21 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 728,
-      "forks": 318,
-      "contributors": 45,
-      "pushed_at": "2026-12-25T15:49:57Z",
+      "stars": 752,
+      "forks": 327,
+      "contributors": 49,
+      "pushed_at": "2026-12-28T12:22:21Z",
       "activity": "active",
       "latest_release": {
-        "tag": "anicraft Nightly v0.3.0-nightly.20261225.51719926122.1.g863aabceaca5",
-        "published_at": "2026-12-25T05:29:09Z",
-        "url": "https://github.com/storytold/anicraft/releases/latest"
+        "tag": "v0.3.0",
+        "published_at": "2026-11-28T08:56:06Z",
+        "url": "https://github.com/storytold/anicraft/releases/tag/v0.3.0"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
-        "Linux"
+        "Linux",
+        "FreeBSD"
       ],
       "install_difficulty": "Easy",
       "formats": [
@@ -335,7 +336,7 @@
         "files": 1,
         "mention": 1
       },
-      "quality_score": 94,
+      "quality_score": 89,
       "summary": "Open-source 2D vector animation studio in Rust with timeline, layers, keyframes and claimed .fla support.",
       "drawbacks": [
         "README warns it is early alpha and not yet for production animation work",
@@ -344,14 +345,14 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/anicraft/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-28 13:26:41"
     },
     {
       "id": 16052,
       "name": "AppFlowy",
       "slug": "appflowy",
       "repository": "appflowy-io/appflowy",
-      "repository_url": "https://github.com/appflowy-io/appflowy",
+      "repository_url": "https://github.com/AppFlowy-IO/AppFlowy",
       "category": {
         "slug": "office",
         "name": "Office",
@@ -361,17 +362,17 @@
         "slug": "notion",
         "name": "Notion"
       },
-      "language": "Rust",
+      "language": "Dart",
       "license": "AGPL-3.0",
-      "stars": 80893,
-      "forks": 6533,
+      "stars": 80968,
+      "forks": 6542,
       "contributors": 382,
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-23T00:41:54Z",
       "activity": "active",
       "latest_release": {
         "tag": "0.16.0",
-        "published_at": "2026-12-23",
-        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/latest"
+        "published_at": "2026-12-23T00:41:54Z",
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0"
       },
       "platforms": [
         "macOS",
@@ -397,7 +398,7 @@
       ],
       "screenshot": null,
       "tool_url": "",
-      "last_checked": "2026-12-25 15:12:30"
+      "last_checked": "2026-12-27 13:26:31"
     },
     {
       "id": 16082,
@@ -416,19 +417,19 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 1526,
-      "forks": 265,
-      "contributors": 50,
-      "pushed_at": "2026-12-21T12:06:19Z",
+      "stars": 1552,
+      "forks": 272,
+      "contributors": 55,
+      "pushed_at": "2026-12-27T00:34:12Z",
       "activity": "active",
       "latest_release": {
-        "tag": "BIMCraft v1.0.0-pre.1",
-        "published_at": "2026-12-09T22:39:04Z",
-        "url": "https://github.com/IPedrax/BIMCraft/releases/latest"
+        "tag": "v1.0.0-pre.1",
+        "published_at": "2026-12-09T14:46:27Z",
+        "url": "https://github.com/IPedrax/BIMCraft/releases/tag/v1.0.0-pre.1"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
         "Linux"
       ],
       "install_difficulty": "Medium",
@@ -450,7 +451,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/bimcraft/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-27 13:26:36"
     },
     {
       "id": 15962,
@@ -518,7 +519,7 @@
       },
       "language": "Swift",
       "license": "MIT",
-      "stars": 19452,
+      "stars": 19483,
       "forks": 1940,
       "contributors": 27,
       "pushed_at": "2026-12-25T07:32:29Z",
@@ -555,7 +556,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/compositor/",
-      "last_checked": "2026-12-26 13:27:25"
+      "last_checked": "2026-12-28 13:26:52"
     },
     {
       "id": 15976,
@@ -678,15 +679,15 @@
       },
       "language": "C",
       "license": "GPL-3.0",
-      "stars": 13826,
-      "forks": 1567,
+      "stars": 13849,
+      "forks": 1573,
       "contributors": 758,
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-27T10:38:53Z",
       "activity": "active",
       "latest_release": {
         "tag": "release-5.8.0",
-        "published_at": "2026-12-21",
-        "url": "https://github.com/darktable-org/darktable/releases/latest"
+        "published_at": "2026-12-21T11:02:17Z",
+        "url": "https://github.com/darktable-org/darktable/releases/tag/release-5.8.0"
       },
       "platforms": [
         "macOS",
@@ -712,7 +713,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/darktable/",
-      "last_checked": "2026-12-25 15:12:30"
+      "last_checked": "2026-12-27 13:26:30"
     },
     {
       "id": 16081,
@@ -731,20 +732,21 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 5277,
-      "forks": 2994,
-      "contributors": 117,
-      "pushed_at": "2026-12-25T00:34:27Z",
+      "stars": 5301,
+      "forks": 2998,
+      "contributors": 132,
+      "pushed_at": "2026-12-27T06:36:36Z",
       "activity": "active",
       "latest_release": {
-        "tag": "DeckCraft v0.21.0 (prerelease candidate)",
-        "published_at": "2026-12-25T17:22:58Z",
-        "url": "https://github.com/storytold/deckcraft/releases/latest"
+        "tag": "v0.21.0",
+        "published_at": "2026-12-26T05:49:07Z",
+        "url": "https://github.com/storytold/deckcraft/releases/tag/v0.21.0"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
-        "Linux"
+        "Linux",
+        "FreeBSD"
       ],
       "install_difficulty": "Easy",
       "formats": [
@@ -770,7 +772,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/deckcraft/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-27 13:26:35"
     },
     {
       "id": 16075,
@@ -789,10 +791,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 1397,
+      "stars": 1404,
       "forks": 150,
-      "contributors": 14,
-      "pushed_at": "2026-12-20T14:57:14Z",
+      "contributors": 17,
+      "pushed_at": "2026-12-27T01:10:10Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.1.0-alpha.30",
@@ -819,7 +821,7 @@
         "files": 1,
         "mention": 1
       },
-      "quality_score": 94,
+      "quality_score": 79,
       "summary": "Local-first, open-source interface design tool in Rust that imports Figma files and offers frames, auto layout, components and prototyping.",
       "drawbacks": [
         "README marks the project as early alpha and notes there is no one-click installer yet",
@@ -828,7 +830,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/desigma/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-28 13:26:34"
     },
     {
       "id": 16076,
@@ -847,20 +849,21 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 5657,
-      "forks": 3761,
-      "contributors": 182,
-      "pushed_at": "2026-12-25T01:22:54Z",
+      "stars": 5681,
+      "forks": 3771,
+      "contributors": 198,
+      "pushed_at": "2026-12-28T11:10:33Z",
       "activity": "active",
       "latest_release": {
-        "tag": "designcraft Nightly v0.23.0-nightly.20261225.51703166280.1.g2031c067ee96",
-        "published_at": "2026-12-25T04:09:38Z",
-        "url": "https://github.com/storytold/designcraft/releases/latest"
+        "tag": "v0.23.0",
+        "published_at": "2026-12-20T02:06:11Z",
+        "url": "https://github.com/storytold/designcraft/releases/tag/v0.23.0"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
-        "Linux"
+        "Linux",
+        "FreeBSD"
       ],
       "install_difficulty": "Easy",
       "formats": [
@@ -886,7 +889,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/designcraft/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-28 13:26:36"
     },
     {
       "id": 16053,
@@ -905,15 +908,15 @@
       },
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 22739,
-      "forks": 1758,
+      "stars": 22747,
+      "forks": 1765,
       "contributors": 55,
-      "pushed_at": "2026-12-24",
+      "pushed_at": "2026-12-24T04:15:31Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.98.2",
-        "published_at": "2026-12-19",
-        "url": "https://github.com/docmost/docmost/releases/latest"
+        "published_at": "2026-12-19T10:34:08Z",
+        "url": "https://github.com/docmost/docmost/releases/tag/v0.98.2"
       },
       "platforms": [
         "Web",
@@ -938,7 +941,7 @@
       ],
       "screenshot": null,
       "tool_url": "",
-      "last_checked": "2026-12-25 15:12:30"
+      "last_checked": "2026-12-27 13:26:32"
     },
     {
       "id": 15963,
@@ -957,10 +960,10 @@
       },
       "language": "Pascal",
       "license": "GPL-2.0",
-      "stars": 4975,
-      "forks": 427,
+      "stars": 4988,
+      "forks": 429,
       "contributors": 86,
-      "pushed_at": "2026-12-26T10:29:34Z",
+      "pushed_at": "2026-12-27T14:11:42Z",
       "activity": "active",
       "latest_release": {
         "tag": "v1.2.13",
@@ -989,7 +992,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/double-commander/",
-      "last_checked": "2026-12-26 13:27:20"
+      "last_checked": "2026-12-28 13:26:45"
     },
     {
       "id": 16077,
@@ -1008,20 +1011,21 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 10182,
-      "forks": 4910,
-      "contributors": 191,
-      "pushed_at": "2026-12-25T17:28:04Z",
+      "stars": 10246,
+      "forks": 4923,
+      "contributors": 205,
+      "pushed_at": "2026-12-28T11:10:52Z",
       "activity": "active",
       "latest_release": {
-        "tag": "effectcraft Nightly v0.27.0-nightly.20261225.51801264536.1.ge04ffd4da62b",
-        "published_at": "2026-12-25T16:44:09Z",
-        "url": "https://github.com/storytold/effectcraft/releases/latest"
+        "tag": "v0.27.0",
+        "published_at": "2026-12-20T14:17:33Z",
+        "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
-        "Linux"
+        "Linux",
+        "FreeBSD"
       ],
       "install_difficulty": "Easy",
       "formats": [],
@@ -1042,7 +1046,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/effectcraft/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-28 13:26:39"
     },
     {
       "id": 16055,
@@ -1061,15 +1065,15 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 138051,
-      "forks": 16753,
+      "stars": 138167,
+      "forks": 16773,
       "contributors": 382,
-      "pushed_at": "2026-12-23",
+      "pushed_at": "2026-12-25T14:16:22Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.18.1",
-        "published_at": "2026-04-21",
-        "url": "https://github.com/excalidraw/excalidraw/releases/latest"
+        "published_at": "2026-04-21T08:43:20Z",
+        "url": "https://github.com/excalidraw/excalidraw/releases/tag/v0.18.1"
       },
       "platforms": [
         "Web",
@@ -1094,7 +1098,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/excalidraw/",
-      "last_checked": "2026-12-25 15:12:30"
+      "last_checked": "2026-12-27 13:26:33"
     },
     {
       "id": 16083,
@@ -1113,19 +1117,19 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 1092,
-      "forks": 171,
-      "contributors": 46,
-      "pushed_at": "2026-12-25T18:00:27Z",
+      "stars": 1101,
+      "forks": 173,
+      "contributors": 49,
+      "pushed_at": "2026-12-25T18:00:28Z",
       "activity": "active",
       "latest_release": {
-        "tag": "FieldCraft v0.11.0-nightly.20261223.356.1 (nightly)",
-        "published_at": "2026-12-23T12:56:28Z",
-        "url": "https://github.com/tangency-labs/fieldcraft/releases/latest"
+        "tag": "v0.11.0",
+        "published_at": "2026-12-16T16:16:50Z",
+        "url": "https://github.com/tangency-labs/fieldcraft/releases/tag/v0.11.0"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
         "Linux"
       ],
       "install_difficulty": "Medium",
@@ -1147,7 +1151,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/fieldcraft/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-27 13:26:37"
     },
     {
       "id": 15933,
@@ -1166,10 +1170,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 6232,
-      "forks": 2173,
+      "stars": 6273,
+      "forks": 2180,
       "contributors": 228,
-      "pushed_at": "2026-12-25T11:14:01Z",
+      "pushed_at": "2026-12-27T04:12:28Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.21.0",
@@ -1210,7 +1214,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/storytold/figcraft/main/docs/images/shot-1-hero.png",
       "tool_url": "https://thedesigntools.site/tools/figcraft/",
-      "last_checked": "2026-12-25 13:27:18"
+      "last_checked": "2026-12-27 13:26:27"
     },
     {
       "id": 15959,
@@ -1229,10 +1233,10 @@
       },
       "language": "C++",
       "license": "LGPL-2.1",
-      "stars": 36985,
-      "forks": 6678,
-      "contributors": 1140,
-      "pushed_at": "2026-12-26T05:53:16Z",
+      "stars": 37081,
+      "forks": 6699,
+      "contributors": 1142,
+      "pushed_at": "2026-12-28T11:53:52Z",
       "activity": "active",
       "latest_release": {
         "tag": "26.3",
@@ -1262,7 +1266,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/freecad/",
-      "last_checked": "2026-12-26 13:27:19"
+      "last_checked": "2026-12-28 13:26:44"
     },
     {
       "id": 15977,
@@ -1339,15 +1343,15 @@
       },
       "language": "JavaScript",
       "license": "AGPL-3.0",
-      "stars": 1312,
+      "stars": 1313,
       "forks": 138,
-      "contributors": 32,
-      "pushed_at": "2026-12-24T18:00:38Z",
+      "contributors": 33,
+      "pushed_at": "2026-12-27T12:18:42Z",
       "activity": "active",
       "latest_release": {
-        "tag": "Haven 4.34.0-beta.2",
-        "published_at": "2026-12-24T18:01:31Z",
-        "url": "https://github.com/ancsemi/Haven/releases/latest"
+        "tag": "v4.33.0",
+        "published_at": "2026-12-24T04:35:53Z",
+        "url": "https://github.com/ancsemi/Haven/releases/tag/v4.33.0"
       },
       "platforms": [
         "Windows",
@@ -1373,7 +1377,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/haven/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-27 13:26:38"
     },
     {
       "id": 15960,
@@ -1392,10 +1396,10 @@
       },
       "language": "C++",
       "license": "GPL-2.0-only",
-      "stars": 6757,
-      "forks": 1366,
-      "contributors": 191,
-      "pushed_at": "2026-12-26T06:59:05Z",
+      "stars": 6766,
+      "forks": 1367,
+      "contributors": 194,
+      "pushed_at": "2026-12-28T03:33:43Z",
       "activity": "active",
       "latest_release": {
         "tag": "v2.2.1.7",
@@ -1435,7 +1439,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/librecad/",
-      "last_checked": "2026-12-26 13:27:21"
+      "last_checked": "2026-12-28 13:26:46"
     },
     {
       "id": 15980,
@@ -1505,10 +1509,10 @@
       },
       "language": "C++",
       "license": "AGPL-3.0",
-      "stars": 1376,
+      "stars": 1394,
       "forks": 169,
       "contributors": 13,
-      "pushed_at": "2026-12-25T02:44:58Z",
+      "pushed_at": "2026-12-28T12:25:35Z",
       "activity": "active",
       "latest_release": {
         "tag": "LYNX SHARE 0.1.35-beta",
@@ -1535,7 +1539,7 @@
         "files": 1,
         "mention": 1
       },
-      "quality_score": 94,
+      "quality_score": 79,
       "summary": "Open-source DAW offering FL Studio-style patterns, Piano Roll, Playlist and Mixer plus claimed .flp project support.",
       "drawbacks": [
         "README labels the current release beta rather than stable",
@@ -1544,7 +1548,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/lynx/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-28 13:26:42"
     },
     {
       "id": 15957,
@@ -1563,10 +1567,10 @@
       },
       "language": "C++",
       "license": "GPL-3.0-only",
-      "stars": 15671,
-      "forks": 3513,
+      "stars": 15692,
+      "forks": 3517,
       "contributors": 578,
-      "pushed_at": "2026-12-25T08:10:34Z",
+      "pushed_at": "2026-12-27T12:14:35Z",
       "activity": "active",
       "latest_release": {
         "tag": "v4.7.8",
@@ -1596,7 +1600,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/musescore-studio/",
-      "last_checked": "2026-12-25 13:27:20"
+      "last_checked": "2026-12-27 13:26:29"
     },
     {
       "id": 15958,
@@ -1615,8 +1619,8 @@
       },
       "language": "",
       "license": "AGPL-3.0",
-      "stars": 6049,
-      "forks": 610,
+      "stars": 6076,
+      "forks": 612,
       "contributors": 15,
       "pushed_at": "2026-11-13T11:50:06Z",
       "activity": "active",
@@ -1653,7 +1657,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/onlyoffice-desktop-editors/",
-      "last_checked": "2026-12-26 13:27:18"
+      "last_checked": "2026-12-28 13:26:43"
     },
     {
       "id": 15956,
@@ -1672,8 +1676,8 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 101056,
-      "forks": 10151,
+      "stars": 101179,
+      "forks": 10164,
       "contributors": 101,
       "pushed_at": "2026-09-24T09:24:44Z",
       "activity": "slow",
@@ -1702,7 +1706,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/opencut/",
-      "last_checked": "2026-12-25 13:27:19"
+      "last_checked": "2026-12-27 13:26:28"
     },
     {
       "id": 15979,
@@ -1774,19 +1778,19 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 27660,
-      "forks": 1136,
-      "contributors": 194,
-      "pushed_at": "2026-12-24T15:16:27Z",
+      "stars": 27862,
+      "forks": 1152,
+      "contributors": 196,
+      "pushed_at": "2026-12-28T10:19:48Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.9.1-beta.144",
-        "published_at": "2026-11-13T07:17:50Z",
-        "url": "https://github.com/AprilNEA/OpenLogi/releases/latest"
+        "tag": "v0.9.0",
+        "published_at": "2026-11-03T23:47:35Z",
+        "url": "https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.0"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
         "Linux"
       ],
       "install_difficulty": "Easy",
@@ -1808,7 +1812,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openlogi/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-28 13:26:33"
     },
     {
       "id": 15975,
@@ -1926,7 +1930,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/yuanzhixiang/openphoto/main/docs/images/hero.png",
       "tool_url": "https://thedesigntools.site/tools/openphoto/",
-      "last_checked": "2026-12-25 13:27:17"
+      "last_checked": "2026-12-27 13:26:26"
     },
     {
       "id": 16087,
@@ -1945,19 +1949,19 @@
       },
       "language": "Java",
       "license": "AGPL-3.0",
-      "stars": 3337,
-      "forks": 380,
-      "contributors": 23,
-      "pushed_at": "2026-12-25T17:21:06Z",
+      "stars": 3357,
+      "forks": 384,
+      "contributors": 26,
+      "pushed_at": "2026-12-28T12:15:17Z",
       "activity": "active",
       "latest_release": {
-        "tag": "Open Suite 20261225-174815",
-        "published_at": "2026-12-25T18:03:38Z",
-        "url": "https://github.com/open-web-security/open-suite/releases/latest"
+        "tag": "20261227-200245",
+        "published_at": "2026-12-27T20:14:31Z",
+        "url": "https://github.com/open-web-security/open-suite/releases/tag/20261227-200245"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
         "Linux"
       ],
       "install_difficulty": "Medium",
@@ -1979,7 +1983,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/opentrap/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-28 13:26:37"
     },
     {
       "id": 16074,
@@ -1998,19 +2002,19 @@
       },
       "language": "C++",
       "license": "MIT",
-      "stars": 1371,
-      "forks": 82,
+      "stars": 1384,
+      "forks": 84,
       "contributors": 9,
-      "pushed_at": "2026-12-24T03:10:08Z",
+      "pushed_at": "2026-12-26T17:33:22Z",
       "activity": "active",
       "latest_release": {
-        "tag": "Patchy 1.61",
-        "published_at": "2026-12-24T03:09:21Z",
-        "url": "https://github.com/SethRobinson/Patchy/releases/latest"
+        "tag": "v1.62",
+        "published_at": "2026-12-26T17:32:23Z",
+        "url": "https://github.com/SethRobinson/Patchy/releases/tag/v1.62"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
         "Linux"
       ],
       "install_difficulty": "Easy",
@@ -2037,7 +2041,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/patchy/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-28 13:26:32"
     },
     {
       "id": 16080,
@@ -2056,20 +2060,21 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 24448,
-      "forks": 8208,
-      "contributors": 381,
-      "pushed_at": "2026-12-25T16:47:10Z",
+      "stars": 24612,
+      "forks": 8229,
+      "contributors": 446,
+      "pushed_at": "2026-12-27T08:45:04Z",
       "activity": "active",
       "latest_release": {
-        "tag": "pdfcraft Nightly v0.23.2-nightly.20261225.51752527494.1.g5843caa8a976",
-        "published_at": "2026-12-25T10:06:03Z",
-        "url": "https://github.com/storytold/pdfcraft/releases/latest"
+        "tag": "v0.23.2",
+        "published_at": "2026-12-02T11:09:44Z",
+        "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2"
       },
       "platforms": [
+        "macOS",
         "Windows",
-        "Mac",
-        "Linux"
+        "Linux",
+        "FreeBSD"
       ],
       "install_difficulty": "Easy",
       "formats": [
@@ -2095,7 +2100,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/pdfcraft/",
-      "last_checked": "2026-12-25 20:32:05"
+      "last_checked": "2026-12-27 13:26:34"
     },
     {
       "id": 16054,
@@ -2114,15 +2119,15 @@
       },
       "language": "Clojure",
       "license": "MPL-2.0",
-      "stars": 63760,
-      "forks": 4594,
+      "stars": 63820,
+      "forks": 4604,
       "contributors": 394,
-      "pushed_at": "2026-12-25",
+      "pushed_at": "2026-12-27T08:54:20Z",
       "activity": "active",
       "latest_release": {
         "tag": "2.20.0",
-        "published_at": "2026-12-09",
-        "url": "https://github.com/penpot/penpot/releases/latest"
+        "published_at": "2026-12-09T14:19:25Z",
+        "url": "https://github.com/penpot/penpot/releases/tag/2.20.0"
       },
       "platforms": [
         "Web",
@@ -2147,7 +2152,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/penpot/",
-      "last_checked": "2026-12-25 15:12:30"
+      "last_checked": "2026-12-27 13:26:32"
     },
     {
       "id": 15931,
@@ -2166,10 +2171,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 85922,
-      "forks": 14859,
-      "contributors": 771,
-      "pushed_at": "2026-12-25T12:22:42Z",
+      "stars": 86243,
+      "forks": 14880,
+      "contributors": 791,
+      "pushed_at": "2026-12-27T12:24:50Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.24.6",
@@ -2210,7 +2215,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg",
       "tool_url": "https://thedesigntools.site/tools/photocraft-artcraft/",
-      "last_checked": "2026-12-25 13:27:16"
+      "last_checked": "2026-12-27 13:26:25"
     },
     {
       "id": 15974,
@@ -2394,8 +2399,8 @@
       },
       "language": "Shell",
       "license": "MIT",
-      "stars": 34625,
-      "forks": 1972,
+      "stars": 34640,
+      "forks": 1973,
       "contributors": 146,
       "pushed_at": "2026-12-17T00:28:41Z",
       "activity": "active",
@@ -2427,7 +2432,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/vscodium/",
-      "last_checked": "2026-12-26 13:27:24"
+      "last_checked": "2026-12-28 13:26:51"
     }
   ]
 }
