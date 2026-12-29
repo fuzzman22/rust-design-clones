@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T14:27:56+00:00",
-  "lastmod": "2026-12-28T13:26:52+00:00",
+  "generated_at": "2026-12-29T13:38:23+00:00",
+  "lastmod": "2026-12-29T13:26:47+00:00",
   "page": "https://thedesigntools.site/clones/",
   "how_it_works": "https://thedesigntools.site/clones/how-it-works/",
   "rust": "https://thedesigntools.site/clones/rust/",
@@ -470,8 +470,8 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 51103,
-      "forks": 16016,
+      "stars": 51179,
+      "forks": 16044,
       "contributors": 990,
       "pushed_at": "2026-12-25T12:21:41Z",
       "activity": "active",
@@ -500,7 +500,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/cal-com/",
-      "last_checked": "2026-12-26 13:27:26"
+      "last_checked": "2026-12-29 13:26:25"
     },
     {
       "id": 15973,
@@ -575,15 +575,15 @@
       },
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 29798,
-      "forks": 3633,
+      "stars": 30304,
+      "forks": 3693,
       "contributors": 67,
-      "pushed_at": "2026-12-26T10:23:59Z",
+      "pushed_at": "2026-12-28T14:14:46Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.2.14",
-        "published_at": "2026-12-09T12:59:07Z",
-        "url": "https://github.com/jub0t/Concat/releases/tag/v0.2.14"
+        "tag": "v0.2.15",
+        "published_at": "2026-12-27T09:00:09Z",
+        "url": "https://github.com/jub0t/Concat/releases/tag/v0.2.15"
       },
       "platforms": [
         "macOS",
@@ -609,7 +609,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/concat/",
-      "last_checked": "2026-12-26 13:27:29"
+      "last_checked": "2026-12-29 13:26:32"
     },
     {
       "id": 16086,
@@ -1170,10 +1170,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 6273,
-      "forks": 2180,
-      "contributors": 228,
-      "pushed_at": "2026-12-27T04:12:28Z",
+      "stars": 6319,
+      "forks": 2195,
+      "contributors": 236,
+      "pushed_at": "2026-12-29T11:18:08Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.21.0",
@@ -1214,7 +1214,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/storytold/figcraft/main/docs/images/shot-1-hero.png",
       "tool_url": "https://thedesigntools.site/tools/figcraft/",
-      "last_checked": "2026-12-27 13:26:27"
+      "last_checked": "2026-12-29 13:26:45"
     },
     {
       "id": 15959,
@@ -1285,15 +1285,15 @@
       },
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 15965,
-      "forks": 2126,
-      "contributors": 125,
-      "pushed_at": "2026-12-26T04:33:32Z",
+      "stars": 16151,
+      "forks": 2143,
+      "contributors": 136,
+      "pushed_at": "2026-12-29T11:26:54Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.15.549",
-        "published_at": "2026-12-24T15:31:04Z",
-        "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.549"
+        "tag": "v0.15.893",
+        "published_at": "2026-12-26T14:00:35Z",
+        "url": "https://github.com/genspark-ai/genoffice/releases/tag/v0.15.893"
       },
       "platforms": [
         "macOS",
@@ -1324,7 +1324,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/genoffice/",
-      "last_checked": "2026-12-26 13:27:30"
+      "last_checked": "2026-12-29 13:26:32"
     },
     {
       "id": 16084,
@@ -1458,8 +1458,8 @@
       },
       "language": "PHP",
       "license": "AGPL-3.0",
-      "stars": 4003,
-      "forks": 452,
+      "stars": 4004,
+      "forks": 456,
       "contributors": 46,
       "pushed_at": "2026-12-18T18:21:03Z",
       "activity": "active",
@@ -1490,7 +1490,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/linkstack/",
-      "last_checked": "2026-12-26 13:27:34"
+      "last_checked": "2026-12-29 13:26:37"
     },
     {
       "id": 16079,
@@ -1567,10 +1567,10 @@
       },
       "language": "C++",
       "license": "GPL-3.0-only",
-      "stars": 15692,
-      "forks": 3517,
+      "stars": 15716,
+      "forks": 3524,
       "contributors": 578,
-      "pushed_at": "2026-12-27T12:14:35Z",
+      "pushed_at": "2026-12-29T09:12:12Z",
       "activity": "active",
       "latest_release": {
         "tag": "v4.7.8",
@@ -1600,7 +1600,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/musescore-studio/",
-      "last_checked": "2026-12-27 13:26:29"
+      "last_checked": "2026-12-29 13:26:47"
     },
     {
       "id": 15958,
@@ -1725,10 +1725,10 @@
       },
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 17235,
-      "forks": 1729,
-      "contributors": 439,
-      "pushed_at": "2026-12-26T12:09:06Z",
+      "stars": 17837,
+      "forks": 1791,
+      "contributors": 453,
+      "pushed_at": "2026-12-29T11:44:26Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.1.63",
@@ -1759,7 +1759,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openidea/",
-      "last_checked": "2026-12-26 13:27:33"
+      "last_checked": "2026-12-29 13:26:36"
     },
     {
       "id": 16085,
@@ -1831,10 +1831,10 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 11103,
-      "forks": 1224,
-      "contributors": 113,
-      "pushed_at": "2026-12-26T03:11:49Z",
+      "stars": 11732,
+      "forks": 1282,
+      "contributors": 116,
+      "pushed_at": "2026-12-29T11:17:50Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.19.0",
@@ -1874,7 +1874,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openpencil/",
-      "last_checked": "2026-12-26 13:27:28"
+      "last_checked": "2026-12-29 13:26:31"
     },
     {
       "id": 15932,
@@ -1930,7 +1930,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/yuanzhixiang/openphoto/main/docs/images/hero.png",
       "tool_url": "https://thedesigntools.site/tools/openphoto/",
-      "last_checked": "2026-12-27 13:26:26"
+      "last_checked": "2026-12-29 13:26:41"
     },
     {
       "id": 16087,
@@ -2171,15 +2171,15 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 86243,
-      "forks": 14880,
-      "contributors": 791,
-      "pushed_at": "2026-12-27T12:24:50Z",
+      "stars": 86679,
+      "forks": 14898,
+      "contributors": 800,
+      "pushed_at": "2026-12-29T12:04:05Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.24.6",
-        "published_at": "2026-12-10T22:33:27Z",
-        "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.6"
+        "tag": "v0.25.0",
+        "published_at": "2026-12-28T19:49:04Z",
+        "url": "https://github.com/storytold/photocraft/releases/tag/v0.25.0"
       },
       "platforms": [
         "macOS",
@@ -2215,7 +2215,7 @@
       ],
       "screenshot": "https://raw.githubusercontent.com/storytold/photocraft/main/docs/images/photocraft-demo.jpg",
       "tool_url": "https://thedesigntools.site/tools/photocraft-artcraft/",
-      "last_checked": "2026-12-27 13:26:25"
+      "last_checked": "2026-12-29 13:26:40"
     },
     {
       "id": 15974,
@@ -2234,15 +2234,15 @@
       },
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 11712,
-      "forks": 746,
-      "contributors": 122,
-      "pushed_at": "2026-12-25T22:23:34Z",
+      "stars": 11783,
+      "forks": 754,
+      "contributors": 124,
+      "pushed_at": "2026-12-28T23:11:20Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v1.7.4",
-        "published_at": "2026-12-17T20:12:14Z",
-        "url": "https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4"
+        "tag": "v1.7.5",
+        "published_at": "2026-12-27T14:35:26Z",
+        "url": "https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.5"
       },
       "platforms": [
         "macOS",
@@ -2273,7 +2273,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/rapidraw/",
-      "last_checked": "2026-12-26 13:27:27"
+      "last_checked": "2026-12-29 13:26:26"
     },
     {
       "id": 15981,
@@ -2292,15 +2292,15 @@
       },
       "language": "Rust",
       "license": "MIT",
-      "stars": 22609,
-      "forks": 1354,
-      "contributors": 276,
-      "pushed_at": "2026-12-26T12:23:39Z",
+      "stars": 25993,
+      "forks": 1586,
+      "contributors": 358,
+      "pushed_at": "2026-12-29T12:25:44Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v1.3.4",
-        "published_at": "2026-12-24T18:21:28Z",
-        "url": "https://github.com/gelenmedya/rustyfiles/releases/tag/v1.3.4"
+        "tag": "v1.3.5",
+        "published_at": "2026-12-28T08:03:19Z",
+        "url": "https://github.com/gelenmedya/rustyfiles/releases/tag/v1.3.5"
       },
       "platforms": [
         "macOS",
@@ -2326,7 +2326,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/rustyfiles/",
-      "last_checked": "2026-12-26 13:27:35"
+      "last_checked": "2026-12-29 13:26:39"
     },
     {
       "id": 15978,
@@ -2345,15 +2345,15 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 23031,
-      "forks": 3383,
-      "contributors": 921,
-      "pushed_at": "2026-12-26T12:22:51Z",
+      "stars": 23485,
+      "forks": 3483,
+      "contributors": 946,
+      "pushed_at": "2026-12-29T12:25:28Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v0.73.0",
-        "published_at": "2026-12-26T01:42:13Z",
-        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.73.0"
+        "tag": "v0.76.0",
+        "published_at": "2026-12-28T14:43:52Z",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.76.0"
       },
       "platforms": [
         "macOS",
@@ -2380,7 +2380,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/solidcraft-cad/",
-      "last_checked": "2026-12-26 13:27:32"
+      "last_checked": "2026-12-29 13:26:34"
     },
     {
       "id": 15961,
