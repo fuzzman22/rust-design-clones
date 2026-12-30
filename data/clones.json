@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T13:38:23+00:00",
-  "lastmod": "2026-12-29T13:26:47+00:00",
+  "generated_at": "2026-12-30T12:55:07+00:00",
+  "lastmod": "2026-12-30T13:27:01+00:00",
   "page": "https://thedesigntools.site/clones/",
   "how_it_works": "https://thedesigntools.site/clones/how-it-works/",
   "rust": "https://thedesigntools.site/clones/rust/",
@@ -364,8 +364,8 @@
       },
       "language": "Dart",
       "license": "AGPL-3.0",
-      "stars": 80968,
-      "forks": 6542,
+      "stars": 81087,
+      "forks": 6556,
       "contributors": 382,
       "pushed_at": "2026-12-23T00:41:54Z",
       "activity": "active",
@@ -398,7 +398,7 @@
       ],
       "screenshot": null,
       "tool_url": "",
-      "last_checked": "2026-12-27 13:26:31"
+      "last_checked": "2026-12-30 13:26:51"
     },
     {
       "id": 16082,
@@ -417,10 +417,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 1552,
-      "forks": 272,
-      "contributors": 55,
-      "pushed_at": "2026-12-27T00:34:12Z",
+      "stars": 1586,
+      "forks": 280,
+      "contributors": 63,
+      "pushed_at": "2026-12-30T05:09:35Z",
       "activity": "active",
       "latest_release": {
         "tag": "v1.0.0-pre.1",
@@ -451,7 +451,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/bimcraft/",
-      "last_checked": "2026-12-27 13:26:36"
+      "last_checked": "2026-12-30 13:26:56"
     },
     {
       "id": 15962,
@@ -679,10 +679,10 @@
       },
       "language": "C",
       "license": "GPL-3.0",
-      "stars": 13849,
-      "forks": 1573,
-      "contributors": 758,
-      "pushed_at": "2026-12-27T10:38:53Z",
+      "stars": 13883,
+      "forks": 1577,
+      "contributors": 763,
+      "pushed_at": "2026-12-30T12:15:01Z",
       "activity": "active",
       "latest_release": {
         "tag": "release-5.8.0",
@@ -713,7 +713,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/darktable/",
-      "last_checked": "2026-12-27 13:26:30"
+      "last_checked": "2026-12-30 13:26:50"
     },
     {
       "id": 16081,
@@ -732,10 +732,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 5301,
-      "forks": 2998,
-      "contributors": 132,
-      "pushed_at": "2026-12-27T06:36:36Z",
+      "stars": 5330,
+      "forks": 3007,
+      "contributors": 134,
+      "pushed_at": "2026-12-30T11:07:15Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.21.0",
@@ -763,7 +763,7 @@
         "files": 1,
         "mention": 0
       },
-      "quality_score": 97,
+      "quality_score": 92,
       "summary": "Open-source presentation and slide designer in pure Rust that opens and saves .pptx files.",
       "drawbacks": [
         "README labels DeckCraft alpha, heading for beta",
@@ -772,7 +772,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/deckcraft/",
-      "last_checked": "2026-12-27 13:26:35"
+      "last_checked": "2026-12-30 13:26:55"
     },
     {
       "id": 16075,
@@ -791,8 +791,8 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 1404,
-      "forks": 150,
+      "stars": 1408,
+      "forks": 151,
       "contributors": 17,
       "pushed_at": "2026-12-27T01:10:10Z",
       "activity": "active",
@@ -830,7 +830,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/desigma/",
-      "last_checked": "2026-12-28 13:26:34"
+      "last_checked": "2026-12-30 13:27:01"
     },
     {
       "id": 16076,
@@ -908,10 +908,10 @@
       },
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 22747,
-      "forks": 1765,
+      "stars": 22779,
+      "forks": 1764,
       "contributors": 55,
-      "pushed_at": "2026-12-24T04:15:31Z",
+      "pushed_at": "2026-12-30T10:39:55Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.98.2",
@@ -941,7 +941,7 @@
       ],
       "screenshot": null,
       "tool_url": "",
-      "last_checked": "2026-12-27 13:26:32"
+      "last_checked": "2026-12-30 13:26:51"
     },
     {
       "id": 15963,
@@ -1065,10 +1065,10 @@
       },
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 138167,
-      "forks": 16773,
+      "stars": 138332,
+      "forks": 16804,
       "contributors": 382,
-      "pushed_at": "2026-12-25T14:16:22Z",
+      "pushed_at": "2026-12-28T10:51:00Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.18.1",
@@ -1098,7 +1098,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/excalidraw/",
-      "last_checked": "2026-12-27 13:26:33"
+      "last_checked": "2026-12-30 13:26:53"
     },
     {
       "id": 16083,
@@ -1117,10 +1117,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 1101,
-      "forks": 173,
+      "stars": 1118,
+      "forks": 177,
       "contributors": 49,
-      "pushed_at": "2026-12-25T18:00:28Z",
+      "pushed_at": "2026-12-28T05:28:25Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.11.0",
@@ -1151,7 +1151,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/fieldcraft/",
-      "last_checked": "2026-12-27 13:26:37"
+      "last_checked": "2026-12-30 13:26:57"
     },
     {
       "id": 15933,
@@ -1343,10 +1343,10 @@
       },
       "language": "JavaScript",
       "license": "AGPL-3.0",
-      "stars": 1313,
-      "forks": 138,
+      "stars": 1315,
+      "forks": 136,
       "contributors": 33,
-      "pushed_at": "2026-12-27T12:18:42Z",
+      "pushed_at": "2026-12-30T12:20:23Z",
       "activity": "active",
       "latest_release": {
         "tag": "v4.33.0",
@@ -1377,7 +1377,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/haven/",
-      "last_checked": "2026-12-27 13:26:38"
+      "last_checked": "2026-12-30 13:26:57"
     },
     {
       "id": 15960,
@@ -1778,10 +1778,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 27862,
-      "forks": 1152,
-      "contributors": 196,
-      "pushed_at": "2026-12-28T10:19:48Z",
+      "stars": 28067,
+      "forks": 1163,
+      "contributors": 205,
+      "pushed_at": "2026-12-30T12:17:12Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.9.0",
@@ -1812,7 +1812,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/openlogi/",
-      "last_checked": "2026-12-28 13:26:33"
+      "last_checked": "2026-12-30 13:27:00"
     },
     {
       "id": 15975,
@@ -2002,15 +2002,15 @@
       },
       "language": "C++",
       "license": "MIT",
-      "stars": 1384,
-      "forks": 84,
+      "stars": 1399,
+      "forks": 86,
       "contributors": 9,
-      "pushed_at": "2026-12-26T17:33:22Z",
+      "pushed_at": "2026-12-29T21:54:08Z",
       "activity": "active",
       "latest_release": {
-        "tag": "v1.62",
-        "published_at": "2026-12-26T17:32:23Z",
-        "url": "https://github.com/SethRobinson/Patchy/releases/tag/v1.62"
+        "tag": "v1.63",
+        "published_at": "2026-12-29T16:57:54Z",
+        "url": "https://github.com/SethRobinson/Patchy/releases/tag/v1.63"
       },
       "platforms": [
         "macOS",
@@ -2041,7 +2041,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/patchy/",
-      "last_checked": "2026-12-28 13:26:32"
+      "last_checked": "2026-12-30 13:26:58"
     },
     {
       "id": 16080,
@@ -2060,10 +2060,10 @@
       },
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 24612,
-      "forks": 8229,
-      "contributors": 446,
-      "pushed_at": "2026-12-27T08:45:04Z",
+      "stars": 24981,
+      "forks": 8272,
+      "contributors": 454,
+      "pushed_at": "2026-12-30T11:09:51Z",
       "activity": "active",
       "latest_release": {
         "tag": "v0.23.2",
@@ -2100,7 +2100,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/pdfcraft/",
-      "last_checked": "2026-12-27 13:26:34"
+      "last_checked": "2026-12-30 13:26:54"
     },
     {
       "id": 16054,
@@ -2119,15 +2119,15 @@
       },
       "language": "Clojure",
       "license": "MPL-2.0",
-      "stars": 63820,
-      "forks": 4604,
-      "contributors": 394,
-      "pushed_at": "2026-12-27T08:54:20Z",
+      "stars": 63940,
+      "forks": 4627,
+      "contributors": 399,
+      "pushed_at": "2026-12-30T12:26:00Z",
       "activity": "active",
       "latest_release": {
-        "tag": "2.20.0",
-        "published_at": "2026-12-09T14:19:25Z",
-        "url": "https://github.com/penpot/penpot/releases/tag/2.20.0"
+        "tag": "2.20.2",
+        "published_at": "2026-12-29T12:13:10Z",
+        "url": "https://github.com/penpot/penpot/releases/tag/2.20.2"
       },
       "platforms": [
         "Web",
@@ -2152,7 +2152,7 @@
       ],
       "screenshot": null,
       "tool_url": "https://thedesigntools.site/tools/penpot/",
-      "last_checked": "2026-12-27 13:26:32"
+      "last_checked": "2026-12-30 13:26:52"
     },
     {
       "id": 15931,

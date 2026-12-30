@@ -17,10 +17,10 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| desigma | Rust | Apache-2.0 | 4/4 | 79/100 | 17 | 1404 | 2026-12-27 | v0.1.0-alpha.30 (2026-12-14) | [deepfounder-ai/desigma](https://github.com/deepfounder-ai/desigma) |
+| desigma | Rust | Apache-2.0 | 4/4 | 79/100 | 17 | 1408 | 2026-12-27 | v0.1.0-alpha.30 (2026-12-14) | [deepfounder-ai/desigma](https://github.com/deepfounder-ai/desigma) |
 | FigCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 236 | 6319 | 2026-12-29 | v0.21.0 (2026-12-16) | [storytold/figcraft](https://github.com/storytold/figcraft) |
 | OpenPencil | TypeScript | MIT | 4/4 | 100/100 | 116 | 11732 | 2026-12-29 | v0.19.0 (2026-12-24) | [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) |
-| Penpot | Clojure | MPL-2.0 | 0/4 | 100/100 | 394 | 63820 | 2026-12-27 | 2.20.0 (2026-12-09) | [penpot/penpot](https://github.com/penpot/penpot) |
+| Penpot | Clojure | MPL-2.0 | 0/4 | 100/100 | 399 | 63940 | 2026-12-30 | 2.20.2 (2026-12-29) | [penpot/penpot](https://github.com/penpot/penpot) |
 
 ## Photoshop clones (4)
 
@@ -28,7 +28,7 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 |---|---|---|---:|---:|---:|---:|---|---|---|
 | Compositor | Swift | MIT | 4/4 | 97/100 | 27 | 19483 | 2026-12-25 | v2.2.1 (2026-12-25) | [robbietilton/Compositor](https://github.com/robbietilton/Compositor) |
 | OpenPhoto | Rust | Apache-2.0 | 4/4 | 53/100 | 2 | 27 | 2026-10-13 | v0.2.2 (2026-10-07) | [yuanzhixiang/openphoto](https://github.com/yuanzhixiang/openphoto) |
-| Patchy | C++ | MIT | 4/4 | 90/100 | 9 | 1384 | 2026-12-26 | v1.62 (2026-12-26) | [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy) |
+| Patchy | C++ | MIT | 4/4 | 90/100 | 9 | 1399 | 2026-12-29 | v1.63 (2026-12-29) | [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy) |
 | PhotoCraft | Rust | Apache-2.0 | 4/4 | 100/100 | 800 | 86679 | 2026-12-29 | v0.25.0 (2026-12-28) | [storytold/photocraft](https://github.com/storytold/photocraft) |
 
 ## CapCut clones (2)
@@ -42,7 +42,7 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| darktable | C | GPL-3.0 | 1/4 | 100/100 | 758 | 13849 | 2026-12-27 | release-5.8.0 (2026-12-21) | [darktable-org/darktable](https://github.com/darktable-org/darktable) |
+| darktable | C | GPL-3.0 | 1/4 | 100/100 | 763 | 13883 | 2026-12-30 | release-5.8.0 (2026-12-21) | [darktable-org/darktable](https://github.com/darktable-org/darktable) |
 | RapidRAW | Rust | AGPL-3.0 | 3/4 | 100/100 | 124 | 11783 | 2026-12-28 | v1.7.5 (2026-12-27) | [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW) |
 
 ## Microsoft Office clones (2)
@@ -56,20 +56,20 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| AppFlowy | Dart | AGPL-3.0 | 1/4 | 100/100 | 382 | 80968 | 2026-12-23 | 0.16.0 (2026-12-23) | [appflowy-io/appflowy](https://github.com/AppFlowy-IO/AppFlowy) |
-| Docmost | TypeScript | AGPL-3.0 | 1/4 | 100/100 | 55 | 22747 | 2026-12-24 | v0.98.2 (2026-12-19) | [docmost/docmost](https://github.com/docmost/docmost) |
+| AppFlowy | Dart | AGPL-3.0 | 1/4 | 100/100 | 382 | 81087 | 2026-12-23 | 0.16.0 (2026-12-23) | [appflowy-io/appflowy](https://github.com/AppFlowy-IO/AppFlowy) |
+| Docmost | TypeScript | AGPL-3.0 | 1/4 | 100/100 | 55 | 22779 | 2026-12-30 | v0.98.2 (2026-12-19) | [docmost/docmost](https://github.com/docmost/docmost) |
 
 ## Abaqus clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| FieldCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 49 | 1101 | 2026-12-25 | v0.11.0 (2026-12-16) | [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) |
+| FieldCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 49 | 1118 | 2026-12-28 | v0.11.0 (2026-12-16) | [tangency-labs/fieldcraft](https://github.com/tangency-labs/fieldcraft) |
 
 ## Acrobat clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| PdfCraft | Rust | Apache-2.0 | 3/4 | 100/100 | 446 | 24612 | 2026-12-27 | v0.23.2 (2026-12-02) | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) |
+| PdfCraft | Rust | Apache-2.0 | 3/4 | 100/100 | 454 | 24981 | 2026-12-30 | v0.23.2 (2026-12-02) | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) |
 
 ## After Effects clones (1)
 
@@ -111,7 +111,7 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| Haven | JavaScript | AGPL-3.0 | 3/4 | 97/100 | 33 | 1313 | 2026-12-27 | v4.33.0 (2026-12-24) | [ancsemi/Haven](https://github.com/ancsemi/Haven) |
+| Haven | JavaScript | AGPL-3.0 | 3/4 | 97/100 | 33 | 1315 | 2026-12-30 | v4.33.0 (2026-12-24) | [ancsemi/Haven](https://github.com/ancsemi/Haven) |
 
 ## FL Studio clones (1)
 
@@ -153,25 +153,25 @@ We scan GitHub every two months and add or remove projects by hand against a fix
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| OpenLogi | Rust | Apache-2.0 | 3/4 | 100/100 | 196 | 27862 | 2026-12-28 | v0.9.0 (2026-11-03) | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) |
+| OpenLogi | Rust | Apache-2.0 | 3/4 | 100/100 | 205 | 28067 | 2026-12-30 | v0.9.0 (2026-11-03) | [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) |
 
 ## Miro clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| Excalidraw | TypeScript | MIT | 0/4 | 84/100 | 382 | 138167 | 2026-12-25 | v0.18.1 (2026-04-21) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) |
+| Excalidraw | TypeScript | MIT | 0/4 | 84/100 | 382 | 138332 | 2026-12-28 | v0.18.1 (2026-04-21) | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) |
 
 ## PowerPoint clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| DeckCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 132 | 5301 | 2026-12-27 | v0.21.0 (2026-12-26) | [storytold/deckcraft](https://github.com/storytold/deckcraft) |
+| DeckCraft | Rust | Apache-2.0 | 3/4 | 92/100 | 134 | 5330 | 2026-12-30 | v0.21.0 (2026-12-26) | [storytold/deckcraft](https://github.com/storytold/deckcraft) |
 
 ## Revit clones (1)
 
 | Project | Language | License | Closeness | Quality | Contributors | Stars | Last push | Latest release | Repository |
 |---|---|---|---:|---:|---:|---:|---|---|---|
-| BIMCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 55 | 1552 | 2026-12-27 | v1.0.0-pre.1 (2026-12-09) | [IPedrax/BIMCraft](https://github.com/IPedrax/BIMCraft) |
+| BIMCraft | Rust | Apache-2.0 | 3/4 | 97/100 | 63 | 1586 | 2026-12-30 | v1.0.0-pre.1 (2026-12-09) | [IPedrax/BIMCraft](https://github.com/IPedrax/BIMCraft) |
 
 ## Sibelius clones (1)
 
